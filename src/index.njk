@@ -1,0 +1,118 @@
+---
+layout: layouts/base.njk
+title: "Dératisation, punaises de lit, cafards – Yvelines (78), Île-de-France, Lyon | HYGI3D"
+description: "HYGI3D : dératisation, désinsectisation (punaises de lit, cafards) et désinfection dans les Yvelines, à Paris, en Île-de-France et à Lyon. Techniciens certifiés Certibiocide. 06 66 55 10 44."
+faqSchema: true
+---
+<section class="wrap hero">
+  <div class="hero__txt">
+    <h1 class="pill"><span class="blip"></span>Dératisation, désinsectisation et désinfection dans les Yvelines, en Île-de-France et à Lyon</h1>
+    <p class="hero__slogan">Les nuisibles,<br><span class="hl">on s’en occupe.</span></p>
+    <p class="hero__p">Rats, souris, cafards, punaises de lit… HYGI3D, l’activité hygiène 3D d’Hygivest, envoie des techniciens certifiés <strong>Certibiocide</strong> chez les particuliers comme chez les professionnels, dans les <strong>Yvelines</strong>, en <strong>Île-de-France</strong> et à <strong>Lyon</strong>.</p>
+    <div class="hero__cta">
+      <a class="btn btn--accent" href="tel:{{ site.phoneIntl }}">{% include "partials/icon-phone.njk" %}Appeler le {{ site.phone }}</a>
+      <a class="btn btn--ghost" href="#diagnostic">Faire mon diagnostic →</a>
+    </div>
+    <ul class="checks"><li>✓ Certibiocide à jour</li><li>✓ Yvelines, Île-de-France &amp; Lyon</li><li>✓ {{ site.rating.value }}/5 sur Google ({{ site.rating.count }} avis)</li></ul>
+  </div>
+  <div class="hero__media">
+    <div class="portrait">
+      <img src="/assets/img/portrait.jpg" alt="Technicien HYGI3D certifié Certibiocide, en tenue de travail" width="820" height="1024" fetchpriority="high">
+      <div class="float float--a"><span class="float__ico"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><span><strong>Certibiocide</strong><span>Équipe certifiée, à jour</span></span></div>
+      <div class="float float--b"><span class="blip" style="background:var(--accent)"></span><span><strong>Yvelines · Lyon</strong><span>Ligne directe {{ site.phone }}</span></span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee__track">
+{%- for i in [1,2] %}<span>Rats</span><b>✦</b><span>Souris</span><b>✦</b><span>Cafards</span><b>✦</b><span>Punaises de lit</span><b>✦</b><span>Puces</span><b>✦</b><span>Fourmis</span><b>✦</b><span>Désinfection</span><b>✦</b>{% endfor %}
+</div></div>
+
+<section id="services" class="wrap section">
+  <p class="eyebrow">Nos services</p>
+  <h2 class="h2">Dératisation, désinsectisation, désinfection : une seule obsession, que ça ne revienne pas.</h2>
+  <div class="grid">
+    {%- for s in services %}
+    <article class="card">
+      <img class="card__img" src="{{ s.img }}" alt="{{ s.imgAlt }}" width="1400" height="933" loading="lazy">
+      <span class="tag">{{ s.court }}</span>
+      <h3><a href="/services/{{ s.slug }}/">{{ s.nom }}</a></h3>
+      <p>{{ s.intro }}</p>
+      <a class="card__meta" href="/services/{{ s.slug }}/">En savoir plus →</a>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+<section id="diagnostic" class="wrap section">
+  <div class="diag">
+    <div class="diag__q">
+      <p class="eyebrow">Diagnostic express</p>
+      <h2 class="h2" style="font-size:clamp(30px,3.8vw,46px)">Rats, cafards, punaises de lit ? Identifiez votre nuisible</h2>
+      <p class="lead" style="margin-top:12px;font-size:16px">Trois clics, et vous savez à quoi vous attendre.</p>
+      <p class="diag__step">1 · Ce que vous avez repéré</p>
+      <div class="chips" data-group="pest">
+        <button type="button" class="chip" data-v="rats" aria-pressed="false">Rats &amp; souris</button>
+        <button type="button" class="chip" data-v="cafards" aria-pressed="false">Cafards</button>
+        <button type="button" class="chip" data-v="punaises" aria-pressed="true">Punaises de lit</button>
+        <button type="button" class="chip" data-v="puces" aria-pressed="false">Puces</button>
+        <button type="button" class="chip" data-v="fourmis" aria-pressed="false">Fourmis</button>
+        <button type="button" class="chip" data-v="desinf" aria-pressed="false">Désinfection</button>
+      </div>
+      <p class="diag__step">2 · Où ça se passe</p>
+      <div class="chips" data-group="place">
+        {%- for p in ["Logement", "Commerce / restaurant", "Copropriété", "Bureaux / entreprise"] %}<button type="button" class="chip" data-v="{{ p }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ p }}</button>{% endfor %}
+      </div>
+      <p class="diag__step">3 · Votre secteur</p>
+      <div class="chips" data-group="zone">
+        <button type="button" class="chip" data-v="Île-de-France" aria-pressed="true">Yvelines / Île-de-France</button>
+        <button type="button" class="chip" data-v="Lyon et métropole" aria-pressed="false">Lyon &amp; métropole</button>
+      </div>
+    </div>
+    <aside class="diag__res" aria-live="polite">
+      <span class="badge" data-out="service">Désinsectisation</span>
+      <h3 data-out="label">Punaises de lit</h3>
+      <div><p class="diag__label">Les signes qui ne trompent pas</p><p data-out="signs"></p></div>
+      <div><p class="diag__label">Notre façon de traiter</p><p data-out="method"></p></div>
+      <p class="diag__sum" data-out="sum"></p>
+      <a class="btn btn--accent" href="tel:{{ site.phoneIntl }}">Appeler maintenant</a>
+      <a data-out="more" href="/services/punaises-de-lit/" style="text-align:center;color:var(--text-dark);font-weight:600">Tout savoir sur ce traitement</a>
+    </aside>
+  </div>
+</section>
+
+<section id="methode" class="wrap section">
+  <p class="eyebrow">Notre méthode</p>
+  <h2 class="h2">Notre méthode de traitement, du premier appel au dernier contrôle.</h2>
+  <img class="banner" src="/assets/img/intervention.jpg" alt="Technicien HYGI3D accueilli par une cliente devant un immeuble, véhicule d’intervention Hygivest garé derrière" width="1774" height="887">
+  <ol class="steps">
+    <li><span class="num">01</span><h3>Votre appel</h3><p>Vous décrivez la situation, on pose les bonnes questions et on fixe un passage.</p></li>
+    <li><span class="num">02</span><h3>L’inspection</h3><p>Le technicien identifie l’espèce, l’ampleur de l’infestation et son origine.</p></li>
+    <li><span class="num">03</span><h3>Le traitement</h3><p>Produits professionnels appliqués par un technicien certifié Certibiocide, adaptés au lieu et à ses occupants.</p></li>
+    <li><span class="num">04</span><h3>La prévention</h3><p>Conseils concrets pour éviter le retour des nuisibles, et passage de contrôle si nécessaire.</p></li>
+  </ol>
+</section>
+
+<section id="confiance" class="dark" style="margin-top:100px">
+  <div class="wrap" style="padding:100px 24px">
+    <p class="eyebrow">Pourquoi nous</p>
+    <h2 class="h2">Une entreprise de dératisation certifiée, qui ne laisse rien au hasard.</h2>
+    <p class="lead">Faire entrer quelqu’un chez soi pour un problème de nuisibles, c’est déjà gênant. On vous doit de la compétence, de la clarté et de la discrétion.</p>
+    <div class="proofs">
+      <div class="proof"><h3>Certibiocide à jour</h3><p>Toute l’équipe détient le certificat obligatoire pour manipuler les biocides professionnels. Pas d’amateurisme avec des produits actifs.</p></div>
+      <div class="proof"><h3>Le sérieux d’Hygivest</h3><p>HYGI3D est l’activité hygiène 3D d’Hygivest : une structure établie, pas un intermédiaire qui sous-traite.</p></div>
+      <div class="proof"><h3>Un traitement expliqué</h3><p>Avant, on vous dit quoi préparer. Après, on vous dit quoi surveiller. Vous savez toujours où vous en êtes.</p></div>
+      <div class="proof"><h3>Avis vérifiables</h3><p>Nos clients notent nos interventions sur Google. Allez les lire : ils parlent mieux que nous.</p></div>
+    </div>
+    <div class="reviews">
+      <div><p class="eyebrow">Avis Google</p><p class="reviews__score">{{ site.rating.value }}<small>/5</small></p><p><span class="stars" aria-hidden="true">★★★★★</span><br>sur {{ site.rating.count }} avis Google</p></div>
+      <p style="flex:2 1 320px;font-size:17px;line-height:1.6;color:var(--muted)">Nos clients notent chaque intervention sur notre fiche Google. Ce sont leurs mots, pas les nôtres : allez les lire avant de nous appeler.</p>
+      <a class="btn btn--dark" href="{{ site.googleReviewsUrl }}" rel="noopener">Lire tous les avis</a>
+    </div>
+  </div>
+</section>
+
+{% include "partials/zones-map.njk" %}
+{% include "partials/questionnaire.njk" %}
+{% include "partials/faq.njk" %}
+{% include "partials/devis.njk" %}

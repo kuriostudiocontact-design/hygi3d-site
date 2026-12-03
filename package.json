@@ -1,0 +1,13 @@
+{
+  "name": "hygi3d-site",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "eleventy",
+    "dev": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  },
+  "type": "module",
+  "private": true
+}

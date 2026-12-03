@@ -1,0 +1,63 @@
+{%- set base = site.url -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "{{ base }}/#organisation",
+      "name": "HYGI3D",
+      "alternateName": "Hygi3D",
+      "url": "{{ base }}/",
+      "logo": "{{ base }}/assets/img/logo-hygi3d.png",
+      "telephone": "{{ site.phoneIntl }}",
+      "email": "{{ site.email }}",
+      "address": { "@type": "PostalAddress", "streetAddress": "{{ site.legal.siege.street }}", "postalCode": "{{ site.legal.siege.postalCode }}", "addressLocality": "{{ site.legal.siege.city }}", "addressCountry": "FR" },
+      "identifier": { "@type": "PropertyValue", "propertyID": "SIRET", "value": "91239022600013" },
+      "parentOrganization": { "@type": "Organization", "name": "{{ site.parent }}" },
+      "sameAs": ["{{ site.linkedin }}"]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "{{ base }}/#villiers",
+      "name": "HYGI3D Île-de-France – Dératisation, désinsectisation, désinfection",
+      "image": "{{ base }}/assets/img/partage-hygi3d.jpg",
+      "url": "{{ base }}/",
+      "telephone": "{{ site.phoneIntl }}",
+      "email": "{{ site.email }}",
+      "priceRange": "€€",
+      "address": { "@type": "PostalAddress", "streetAddress": "5 rue de la Gare", "postalCode": "78640", "addressLocality": "Villiers-Saint-Frédéric", "addressRegion": "Île-de-France", "addressCountry": "FR" },
+      "geo": { "@type": "GeoCoordinates", "latitude": 48.8167, "longitude": 1.8833 },
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "Yvelines" },
+        { "@type": "City", "name": "Paris" },
+        { "@type": "AdministrativeArea", "name": "Île-de-France" }
+      ],
+      "knowsAbout": ["Dératisation", "Désinsectisation", "Désinfection", "Punaises de lit", "Cafards", "Rats", "Souris", "Certibiocide"],
+      "parentOrganization": { "@id": "{{ base }}/#organisation" }
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "{{ base }}/#lyon",
+      "name": "HYGI3D Lyon – Dératisation, désinsectisation, désinfection",
+      "image": "{{ base }}/assets/img/partage-hygi3d.jpg",
+      "url": "{{ base }}/zones/lyon/",
+      "telephone": "{{ site.phoneIntl }}",
+      "email": "{{ site.email }}",
+      "priceRange": "€€",
+      "address": { "@type": "PostalAddress", "addressLocality": "Lyon", "addressRegion": "Auvergne-Rhône-Alpes", "addressCountry": "FR" },
+      "areaServed": [{ "@type": "City", "name": "Lyon" }, { "@type": "AdministrativeArea", "name": "Métropole de Lyon" }],
+      "knowsAbout": ["Dératisation", "Désinsectisation", "Désinfection", "Punaises de lit", "Cafards"],
+      "parentOrganization": { "@id": "{{ base }}/#organisation" }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{ base }}/#site",
+      "url": "{{ base }}/",
+      "name": "HYGI3D",
+      "inLanguage": "fr-FR",
+      "publisher": { "@id": "{{ base }}/#organisation" }
+    }
+  ]
+}
+</script>

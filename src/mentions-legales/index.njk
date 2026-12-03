@@ -1,0 +1,26 @@
+---
+layout: layouts/base.njk
+title: "Mentions légales et données personnelles | HYGI3D"
+description: "Mentions légales du site hygi3d.fr : éditeur, hébergeur, données personnelles."
+crumbs:
+  - name: "Mentions légales"
+---
+<div class="wrap">
+<nav class="crumbs" aria-label="Fil d’Ariane"><a href="/">Accueil</a> › Mentions légales</nav>
+<div class="legal" style="padding-top:24px">
+<h1 style="font-size:clamp(32px,4vw,48px);color:var(--ink)">Mentions légales</h1>
+<h2>Éditeur du site</h2>
+<p>{{ site.legal.raisonSociale }}, {{ site.legal.forme }} au capital de {{ site.legal.capital }}<br>
+Siège social : {{ site.legal.siege.street }}, {{ site.legal.siege.postalCode }} {{ site.legal.siege.city }}<br>
+SIRET : {{ site.legal.siret }} · {{ site.legal.rcs }}<br>
+Téléphone : {{ site.phone }} · E-mail : <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>
+Directeur de la publication : {{ site.legal.directeur }}</p>
+<h2>Hébergeur</h2>
+<p>{{ site.host.name }}<br>{{ site.host.address }}<br>{{ site.host.url }}</p>
+<h2>Données personnelles</h2>
+<p>Ce site n’enregistre aucune donnée personnelle : les formulaires de devis et de candidature préparent un e-mail que vous envoyez vous-même depuis votre messagerie. Les informations que vous nous transmettez par e-mail ou par téléphone servent uniquement à répondre à votre demande ou à étudier votre candidature, et ne sont jamais cédées à des tiers. Vous pouvez demander leur consultation, leur rectification ou leur suppression en écrivant à <a href="mailto:{{ site.email }}">{{ site.email }}</a>. Vous pouvez aussi adresser une réclamation à la CNIL (cnil.fr).</p>
+<h2>Cookies et services tiers</h2>
+<p>Ce site ne dépose pas de cookie publicitaire ni de mesure d’audience. Les polices de caractères sont chargées depuis les serveurs de Google Fonts.</p>
+<h2>Propriété intellectuelle</h2>
+<p>Les textes, photos, logos et éléments graphiques de ce site sont la propriété de HYGI3D ou utilisés avec autorisation. Toute reproduction sans accord préalable est interdite.</p>
+</div></div>

@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "deratisation",
+    "nom": "Dératisation",
+    "court": "Rats et souris",
+    "h1": "Dératisation : rats et souris",
+    "title": "Dératisation rats et souris – Yvelines, Île-de-France, Lyon | HYGI3D",
+    "description": "Dératisation par des techniciens certifiés Certibiocide : rats et souris en logement, cave, restaurant ou copropriété. Yvelines, Île-de-France et Lyon. 06 66 55 10 44.",
+    "img": "/assets/img/deratisation.jpg",
+    "imgAlt": "Technicien HYGI3D installant un poste d’appâtage sécurisé dans une cave",
+    "intro": "Rats et souris abîment les câbles et les denrées, salissent les lieux et peuvent transmettre des maladies. Plus on agit tôt, plus le traitement est simple.",
+    "signes": ["Crottes le long des murs et dans les placards", "Traces de grignotage sur les emballages, les câbles ou les portes", "Bruits de grattement dans les cloisons ou le plafond, surtout la nuit", "Odeur d’urine persistante, traces grasses le long des passages"],
+    "methode": ["Inspection des points d’entrée, des zones de passage et des nids", "Pose de postes d’appâtage sécurisés, hors de portée des enfants et des animaux", "Conseils de rebouchage et de rangement pour couper l’accès aux rongeurs", "Passage de contrôle et ajustement si nécessaire"],
+    "lieux": "Logements, caves, parkings, restaurants, commerces, copropriétés, entrepôts."
+  },
+  {
+    "slug": "punaises-de-lit",
+    "nom": "Punaises de lit",
+    "court": "Punaises de lit",
+    "h1": "Traitement contre les punaises de lit",
+    "title": "Punaises de lit : traitement professionnel – Yvelines, Île-de-France, Lyon | HYGI3D",
+    "description": "Punaises de lit : inspection pièce par pièce et traitement professionnel par des techniciens certifiés Certibiocide. Yvelines, Île-de-France et Lyon. 06 66 55 10 44.",
+    "img": "/assets/img/punaises.jpg",
+    "imgAlt": "Technicienne HYGI3D inspectant les coutures d’un matelas à la lampe",
+    "intro": "Les punaises de lit se cachent dans les coutures, les sommiers, les plinthes et les meubles. Les produits du commerce suffisent rarement : un traitement professionnel complet évite qu’elles reviennent.",
+    "signes": ["Piqûres groupées ou alignées au réveil", "Petites taches noires sur le matelas, le sommier ou les draps", "Traces de sang sur les draps", "Mues ou insectes bruns de quelques millimètres dans les coutures"],
+    "methode": ["Inspection pièce par pièce pour repérer tous les refuges", "Fiche de préparation avant notre passage : linge à laver à 60 °C, pièces à dégager", "Traitement de la literie, des plinthes, du mobilier et des recoins", "Consignes après traitement et contrôle si nécessaire"],
+    "lieux": "Appartements, maisons, hôtels, résidences, foyers, logements meublés."
+  },
+  {
+    "slug": "cafards",
+    "nom": "Cafards et blattes",
+    "court": "Cafards",
+    "h1": "Désinsectisation : cafards et blattes",
+    "title": "Cafards et blattes : désinsectisation – Yvelines, Île-de-France, Lyon | HYGI3D",
+    "description": "Cafards et blattes en cuisine, restaurant ou immeuble : désinsectisation ciblée par des techniciens certifiés Certibiocide. Yvelines, Île-de-France et Lyon. 06 66 55 10 44.",
+    "img": "/assets/img/desinfection.jpg",
+    "imgAlt": "Technicien HYGI3D traitant une cuisine professionnelle",
+    "intro": "Les cafards fuient la lumière et se multiplient vite dans la chaleur des cuisines, des gaines techniques et des locaux poubelles. Un traitement ciblé là où ils se cachent est la clé.",
+    "signes": ["Insectes qui s’enfuient quand on allume la lumière", "Petites crottes noires et mues dans les placards ou derrière l’électroménager", "Odeur rance dans la cuisine", "Oothèques (petites capsules brunes) dans les recoins"],
+    "methode": ["Repérage des zones de passage et des refuges (gaines, joints, électroménager)", "Application d’un gel insecticide professionnel ciblé", "Conseils d’hygiène et de rangement pour éviter le retour", "Contrôle et complément de traitement si nécessaire"],
+    "lieux": "Cuisines, restaurants, commerces alimentaires, immeubles, gaines et vide-ordures."
+  },
+  {
+    "slug": "desinfection",
+    "nom": "Désinfection",
+    "court": "Désinfection",
+    "h1": "Désinfection de locaux",
+    "title": "Désinfection de locaux, vide-ordures, locaux poubelles – Yvelines, Lyon | HYGI3D",
+    "description": "Désinfection professionnelle de locaux, vide-ordures, locaux poubelles et surfaces à risque. Yvelines, Île-de-France et Lyon. Techniciens certifiés. 06 66 55 10 44.",
+    "img": "/assets/img/desinfection.jpg",
+    "imgAlt": "Désinfection d’une cuisine professionnelle par pulvérisation",
+    "intro": "Après une infestation, dans un vide-ordures ou un local poubelles, ou sur des surfaces exposées à un risque sanitaire, une désinfection professionnelle remet les lieux en état.",
+    "signes": ["Local à assainir après une infestation de nuisibles", "Vide-ordures ou local poubelles malodorant", "Surfaces exposées à un risque sanitaire", "Besoin d’assainir avant une remise en location ou une réouverture"],
+    "methode": ["Évaluation des surfaces et des zones à risque", "Nettoyage préalable des zones les plus exposées", "Application d’un désinfectant professionnel adapté aux surfaces et à l’usage des lieux", "Consignes de remise en service des locaux"],
+    "lieux": "Locaux professionnels, parties communes, vide-ordures, locaux poubelles, logements."
+  }
+]

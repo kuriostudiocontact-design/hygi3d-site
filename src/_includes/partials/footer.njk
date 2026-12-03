@@ -1,0 +1,29 @@
+<footer class="footer">
+  <div class="wrap footer__in">
+    <div class="footer__brand">
+      <img src="/assets/img/logo-hygi3d.png" alt="Hygi3D" width="88" height="88" loading="lazy">
+      <p>Dératisation, désinsectisation et désinfection<br>dans les Yvelines, en Île-de-France et à Lyon.</p>
+      <address>HYGI3D – {{ site.legal.siege.street }}, {{ site.legal.siege.postalCode }} {{ site.legal.siege.city }}<br>
+      Agence : 5 rue de la Gare, 78640 Villiers-Saint-Frédéric · Lyon et métropole<br>
+      <a href="tel:{{ site.phoneIntl }}">{{ site.phone }}</a> · <a href="mailto:{{ site.email }}">{{ site.email }}</a></address>
+    </div>
+    <nav class="footer__col" aria-label="Services">
+      <p class="footer__title">Services</p>
+      {%- for s in services %}<a href="/services/{{ s.slug }}/">{{ s.nom }}</a>{% endfor %}
+    </nav>
+    <nav class="footer__col" aria-label="Villes">
+      <p class="footer__title">Zones d’intervention</p>
+      {%- for c in cities | limit(9) %}<a href="/zones/{{ c.slug }}/">{{ c.nom }}</a>{% endfor %}
+      <a href="/zones/">Toutes les villes</a>
+    </nav>
+    <nav class="footer__col" aria-label="HYGI3D">
+      <p class="footer__title">HYGI3D</p>
+      <a href="/blog/">Conseils anti-nuisibles</a>
+      <a href="/nous-rejoindre/">Nous rejoindre</a>
+      <a href="/#devis">Demander un devis</a>
+      <a href="{{ site.linkedin }}" rel="noopener">LinkedIn</a>
+      <a href="/mentions-legales/">Mentions légales</a>
+    </nav>
+  </div>
+  <div class="wrap footer__bottom">© 2026 HYGI3D · SASU au capital de 500 € · SIRET {{ site.legal.siret }} · <a href="/mentions-legales/">Mentions légales</a></div>
+</footer>

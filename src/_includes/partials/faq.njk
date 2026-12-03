@@ -1,0 +1,7 @@
+<section id="faq" class="faq">
+  <p class="eyebrow" style="text-align:center">Questions fréquentes</p>
+  <h2>{{ faqTitle or "Questions sur la dératisation et la désinsectisation" }}</h2>
+  {%- for f in (faqItems or faq) %}
+  <details{% if loop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+  {%- endfor %}
+</section>

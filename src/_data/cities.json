@@ -1,0 +1,455 @@
+[
+ {
+  "nom": "Villiers-Saint-Frédéric",
+  "slug": "villiers-saint-frederic",
+  "cp": [
+   "78640"
+  ],
+  "insee": "78683",
+  "population": 3395,
+  "departement": "Yvelines",
+  "dep": "78",
+  "region": "Île-de-France",
+  "zone": "idf",
+  "epci": "CC Coeur d'Yvelines",
+  "voisins": [
+   "Beynes",
+   "Jouars-Pontchartrain",
+   "Neauphle-le-Château",
+   "Montfort-l'Amaury",
+   "La Queue-les-Yvelines",
+   "Garancières",
+   "Gambais",
+   "Saint-Germain-de-la-Grange",
+   "Méré",
+   "Saint-Rémy-l'Honoré"
+  ]
+ },
+ {
+  "nom": "Versailles",
+  "slug": "versailles",
+  "cp": [
+   "78000"
+  ],
+  "insee": "78646",
+  "population": 84095,
+  "departement": "Yvelines",
+  "dep": "78",
+  "region": "Île-de-France",
+  "zone": "idf",
+  "epci": "CA Versailles Grand Parc (CAVGP)",
+  "voisins": [
+   "Le Chesnay-Rocquencourt",
+   "Vélizy-Villacoublay",
+   "Saint-Cyr-l'École",
+   "La Celle-Saint-Cloud",
+   "Viroflay",
+   "Bois-d'Arcy",
+   "Fontenay-le-Fleury",
+   "Bougival",
+   "Jouy-en-Josas",
+   "Noisy-le-Roi"
+  ]
+ },
+ {
+  "nom": "Saint-Germain-en-Laye",
+  "slug": "saint-germain-en-laye",
+  "cp": [
+   "78100",
+   "78112"
+  ],
+  "insee": "78551",
+  "population": 45931,
+  "departement": "Yvelines",
+  "dep": "78",
+  "region": "Île-de-France",
+  "zone": "idf",
+  "epci": "CA Saint Germain Boucles de Seine",
+  "voisins": [
+   "Sartrouville",
+   "Bezons",
+   "Houilles",
+   "Chatou",
+   "Maisons-Laffitte",
+   "Marly-le-Roi",
+   "Le Pecq",
+   "Le Vésinet",
+   "Carrières-sur-Seine",
+   "Montesson"
+  ]
+ },
+ {
+  "nom": "Sartrouville",
+  "slug": "sartrouville",
+  "cp": [
+   "78500"
+  ],
+  "insee": "78586",
+  "population": 52763,
+  "departement": "Yvelines",
+  "dep": "78",
+  "region": "Île-de-France",
+  "zone": "idf",
+  "epci": "CA Saint Germain Boucles de Seine",
+  "voisins": [
+   "Saint-Germain-en-Laye",
+   "Bezons",
+   "Houilles",
+   "Chatou",
+   "Maisons-Laffitte",
+   "Marly-le-Roi",
+   "Le Pecq",
+   "Le Vésinet",
+   "Carrières-sur-Seine",
+   "Montesson"
+  ]
+ },
+ {
+  "nom": "Poissy",
+  "slug": "poissy",
+  "cp": [
+   "78300"
+  ],
+  "insee": "78498",
+  "population": 40983,
+  "departement": "Yvelines",
+  "dep": "78",
+  "region": "Île-de-France",
+  "zone": "idf",
+  "epci": "CU Grand Paris Seine et Oise",
+  "voisins": [
+   "Mantes-la-Jolie",
+   "Conflans-Sainte-Honorine",
+   "Les Mureaux",
+   "Mantes-la-Ville",
+   "Achères",
+   "Carrières-sous-Poissy",
+   "Limay",
+   "Verneuil-sur-Seine",
+   "Andrésy",
+   "Aubergenville"
+  ]
+ },
+ {
+  "nom": "Mantes-la-Jolie",
+  "slug": "mantes-la-jolie",
+  "cp": [
+   "78200"
+  ],
+  "insee": "78361",
+  "population": 43526,
+  "departement": "Yvelines",
+  "dep": "78",
+  "region": "Île-de-France",
+  "zone": "idf",
+  "epci": "CU Grand Paris Seine et Oise",
+  "voisins": [
+   "Poissy",
+   "Conflans-Sainte-Honorine",
+   "Les Mureaux",
+   "Mantes-la-Ville",
+   "Achères",
+   "Carrières-sous-Poissy",
+   "Limay",
+   "Verneuil-sur-Seine",
+   "Andrésy",
+   "Aubergenville"
+  ]
+ },
+ {
+  "nom": "Conflans-Sainte-Honorine",
+  "slug": "conflans-sainte-honorine",
+  "cp": [
+   "78700"
+  ],
+  "insee": "78172",
+  "population": 36958,
+  "departement": "Yvelines",
+  "dep": "78",
+  "region": "Île-de-France",
+  "zone": "idf",
+  "epci": "CU Grand Paris Seine et Oise",
+  "voisins": [
+   "Mantes-la-Jolie",
+   "Poissy",
+   "Les Mureaux",
+   "Mantes-la-Ville",
+   "Achères",
+   "Carrières-sous-Poissy",
+   "Limay",
+   "Verneuil-sur-Seine",
+   "Andrésy",
+   "Aubergenville"
+  ]
+ },
+ {
+  "nom": "Plaisir",
+  "slug": "plaisir",
+  "cp": [
+   "78370"
+  ],
+  "insee": "78490",
+  "population": 31811,
+  "departement": "Yvelines",
+  "dep": "78",
+  "region": "Île-de-France",
+  "zone": "idf",
+  "epci": "CA de Saint Quentin en Yvelines",
+  "voisins": [
+   "Trappes",
+   "Montigny-le-Bretonneux",
+   "Guyancourt",
+   "Élancourt",
+   "Maurepas",
+   "Les Clayes-sous-Bois",
+   "Villepreux",
+   "Voisins-le-Bretonneux",
+   "Magny-les-Hameaux",
+   "La Verrière"
+  ]
+ },
+ {
+  "nom": "Montigny-le-Bretonneux",
+  "slug": "montigny-le-bretonneux",
+  "cp": [
+   "78180"
+  ],
+  "insee": "78423",
+  "population": 32465,
+  "departement": "Yvelines",
+  "dep": "78",
+  "region": "Île-de-France",
+  "zone": "idf",
+  "epci": "CA de Saint Quentin en Yvelines",
+  "voisins": [
+   "Trappes",
+   "Plaisir",
+   "Guyancourt",
+   "Élancourt",
+   "Maurepas",
+   "Les Clayes-sous-Bois",
+   "Villepreux",
+   "Voisins-le-Bretonneux",
+   "Magny-les-Hameaux",
+   "La Verrière"
+  ]
+ },
+ {
+  "nom": "Trappes",
+  "slug": "trappes",
+  "cp": [
+   "78190"
+  ],
+  "insee": "78621",
+  "population": 34689,
+  "departement": "Yvelines",
+  "dep": "78",
+  "region": "Île-de-France",
+  "zone": "idf",
+  "epci": "CA de Saint Quentin en Yvelines",
+  "voisins": [
+   "Montigny-le-Bretonneux",
+   "Plaisir",
+   "Guyancourt",
+   "Élancourt",
+   "Maurepas",
+   "Les Clayes-sous-Bois",
+   "Villepreux",
+   "Voisins-le-Bretonneux",
+   "Magny-les-Hameaux",
+   "La Verrière"
+  ]
+ },
+ {
+  "nom": "Guyancourt",
+  "slug": "guyancourt",
+  "cp": [
+   "78280"
+  ],
+  "insee": "78297",
+  "population": 29778,
+  "departement": "Yvelines",
+  "dep": "78",
+  "region": "Île-de-France",
+  "zone": "idf",
+  "epci": "CA de Saint Quentin en Yvelines",
+  "voisins": [
+   "Trappes",
+   "Montigny-le-Bretonneux",
+   "Plaisir",
+   "Élancourt",
+   "Maurepas",
+   "Les Clayes-sous-Bois",
+   "Villepreux",
+   "Voisins-le-Bretonneux",
+   "Magny-les-Hameaux",
+   "La Verrière"
+  ]
+ },
+ {
+  "nom": "Élancourt",
+  "slug": "elancourt",
+  "cp": [
+   "78990"
+  ],
+  "insee": "78208",
+  "population": 26365,
+  "departement": "Yvelines",
+  "dep": "78",
+  "region": "Île-de-France",
+  "zone": "idf",
+  "epci": "CA de Saint Quentin en Yvelines",
+  "voisins": [
+   "Trappes",
+   "Montigny-le-Bretonneux",
+   "Plaisir",
+   "Guyancourt",
+   "Maurepas",
+   "Les Clayes-sous-Bois",
+   "Villepreux",
+   "Voisins-le-Bretonneux",
+   "Magny-les-Hameaux",
+   "La Verrière"
+  ]
+ },
+ {
+  "nom": "Rambouillet",
+  "slug": "rambouillet",
+  "cp": [
+   "78120"
+  ],
+  "insee": "78517",
+  "population": 27724,
+  "departement": "Yvelines",
+  "dep": "78",
+  "region": "Île-de-France",
+  "zone": "idf",
+  "epci": "CA Rambouillet Territoires",
+  "voisins": [
+   "Les Essarts-le-Roi",
+   "Le Perray-en-Yvelines",
+   "Saint-Arnoult-en-Yvelines",
+   "Ablis",
+   "Bonnelles",
+   "Auffargis",
+   "Bullion",
+   "Sonchamp",
+   "Cernay-la-Ville",
+   "Gazeran"
+  ]
+ },
+ {
+  "nom": "Le Chesnay-Rocquencourt",
+  "slug": "le-chesnay-rocquencourt",
+  "cp": [
+   "78150"
+  ],
+  "insee": "78158",
+  "population": 30689,
+  "departement": "Yvelines",
+  "dep": "78",
+  "region": "Île-de-France",
+  "zone": "idf",
+  "epci": "CA Versailles Grand Parc (CAVGP)",
+  "voisins": [
+   "Versailles",
+   "Vélizy-Villacoublay",
+   "Saint-Cyr-l'École",
+   "La Celle-Saint-Cloud",
+   "Viroflay",
+   "Bois-d'Arcy",
+   "Fontenay-le-Fleury",
+   "Bougival",
+   "Jouy-en-Josas",
+   "Noisy-le-Roi"
+  ]
+ },
+ {
+  "nom": "Houilles",
+  "slug": "houilles",
+  "cp": [
+   "78800"
+  ],
+  "insee": "78311",
+  "population": 33983,
+  "departement": "Yvelines",
+  "dep": "78",
+  "region": "Île-de-France",
+  "zone": "idf",
+  "epci": "CA Saint Germain Boucles de Seine",
+  "voisins": [
+   "Sartrouville",
+   "Saint-Germain-en-Laye",
+   "Bezons",
+   "Chatou",
+   "Maisons-Laffitte",
+   "Marly-le-Roi",
+   "Le Pecq",
+   "Le Vésinet",
+   "Carrières-sur-Seine",
+   "Montesson"
+  ]
+ },
+ {
+  "nom": "Chatou",
+  "slug": "chatou",
+  "cp": [
+   "78400"
+  ],
+  "insee": "78146",
+  "population": 30598,
+  "departement": "Yvelines",
+  "dep": "78",
+  "region": "Île-de-France",
+  "zone": "idf",
+  "epci": "CA Saint Germain Boucles de Seine",
+  "voisins": [
+   "Sartrouville",
+   "Saint-Germain-en-Laye",
+   "Bezons",
+   "Houilles",
+   "Maisons-Laffitte",
+   "Marly-le-Roi",
+   "Le Pecq",
+   "Le Vésinet",
+   "Carrières-sur-Seine",
+   "Montesson"
+  ]
+ },
+ {
+  "nom": "Lyon",
+  "slug": "lyon",
+  "cp": [
+   "69001",
+   "69002",
+   "69003",
+   "69004",
+   "69005",
+   "69006",
+   "69007",
+   "69008",
+   "69009"
+  ],
+  "insee": "69123",
+  "population": 519127,
+  "departement": "Rhône",
+  "dep": "69",
+  "region": "Auvergne-Rhône-Alpes",
+  "zone": "lyon",
+  "epci": "Métropole de Lyon",
+  "voisins": [
+   "Villeurbanne",
+   "Vénissieux",
+   "Vaulx-en-Velin",
+   "Saint-Priest",
+   "Caluire-et-Cuire",
+   "Bron",
+   "Oullins-Pierre-Bénite",
+   "Meyzieu",
+   "Rillieux-la-Pape",
+   "Décines-Charpieu",
+   "Tassin-la-Demi-Lune",
+   "Sainte-Foy-lès-Lyon"
+  ]
+ }
+]

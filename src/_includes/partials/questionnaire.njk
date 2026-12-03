@@ -1,0 +1,61 @@
+<section id="rejoindre" class="wrap section">
+  <div class="join">
+    <div class="join__side">
+      <p class="eyebrow" style="color:var(--accent)">Rejoindre l’aventure</p>
+      <h2>HYGI3D grandit. Et si c’était avec vous ?</h2>
+      <p style="font-size:17px;line-height:1.6;color:var(--muted-dark)">Technicien, commercial ou entrepreneur qui veut porter HYGI3D dans sa ville : on cherche des gens sérieux, partout en France. Quatre questions, deux minutes.</p>
+      <ul class="checks"><li>✓ Débutants motivés bienvenus</li><li>✓ Profils confirmés en hygiène 3D</li><li>✓ Toutes les régions de France</li></ul>
+    </div>
+    <div class="join__panel" id="questionnaire">
+      <div class="jwrap">
+        <div style="display:flex;justify-content:space-between;gap:12px;font-size:13px;font-weight:700;color:var(--muted)"><span data-out="jstep">Étape 1 sur 4</span><span data-out="jname">Votre profil</span></div>
+        <div class="progress"><i></i></div>
+        <div class="jstep on" data-step="1">
+          <h3>Vous êtes…</h3>
+          <div class="chips" data-group="profil">
+            <button type="button" class="opt" data-v="Technicien·ne 3D" aria-pressed="true"><strong>Technicien·ne 3D</strong><span>Vous intervenez sur le terrain</span></button>
+            <button type="button" class="opt" data-v="Commercial·e" aria-pressed="false"><strong>Commercial·e</strong><span>Vous développez la clientèle pro</span></button>
+            <button type="button" class="opt" data-v="Entrepreneur·e" aria-pressed="false"><strong>Entrepreneur·e</strong><span>Vous voulez lancer HYGI3D dans votre ville</span></button>
+            <button type="button" class="opt" data-v="Autre profil" aria-pressed="false"><strong>Autre profil</strong><span>Surprenez-nous</span></button>
+          </div>
+        </div>
+        <div class="jstep" data-step="2">
+          <h3>Votre expérience dans la 3D</h3>
+          <div class="chips" data-group="exp">
+            {%- for o in ["Aucune, mais motivé·e", "Moins de 2 ans", "2 à 5 ans", "Plus de 5 ans"] %}<button type="button" class="chip" data-v="{{ o }}" aria-pressed="false">{{ o }}</button>{% endfor %}
+          </div>
+          <p class="diag__step">Avez-vous le Certibiocide ?</p>
+          <div class="chips" data-group="certi">
+            {%- for o in ["Oui", "En cours", "Pas encore"] %}<button type="button" class="chip" data-v="{{ o }}" aria-pressed="false">{{ o }}</button>{% endfor %}
+          </div>
+        </div>
+        <div class="jstep" data-step="3">
+          <h3>Où voulez-vous travailler ?</h3>
+          <div class="chips" data-group="region">
+            {%- for r in ["Auvergne-Rhône-Alpes","Bourgogne-Franche-Comté","Bretagne","Centre-Val de Loire","Corse","Grand Est","Hauts-de-France","Île-de-France","Normandie","Nouvelle-Aquitaine","Occitanie","Pays de la Loire","Provence-Alpes-Côte d’Azur"] %}<button type="button" class="chip" data-v="{{ r }}" aria-pressed="false">{{ r }}</button>{% endfor %}
+          </div>
+          <label class="form" style="margin-top:20px;display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:600">Ville ou secteur précis (facultatif)<input class="field" name="ville" placeholder="Ex. : Nantes et alentours"></label>
+        </div>
+        <div class="jstep" data-step="4">
+          <h3>On fait connaissance</h3>
+          <div class="form">
+            <label>Prénom et nom<input class="field" name="cnom" autocomplete="name"></label>
+            <label>Téléphone<input class="field" type="tel" name="ctel" autocomplete="tel"></label>
+            <label class="full">E-mail<input class="field" type="email" name="cemail" autocomplete="email"></label>
+            <label class="full">En deux phrases : pourquoi HYGI3D ?<textarea class="field" name="motivation" rows="3"></textarea></label>
+          </div>
+        </div>
+        <div class="jnav">
+          <button type="button" class="btn btn--ghost" data-j="back" hidden>Retour</button>
+          <button type="button" class="btn btn--dark" data-j="next" style="margin-left:auto">Continuer</button>
+          <button type="button" class="btn btn--dark" data-j="send" style="margin-left:auto" hidden>Envoyer ma candidature par e-mail</button>
+        </div>
+      </div>
+      <div class="done" role="status">
+        <img src="/assets/img/logo-hygi3d.png" alt="" width="84" height="84" style="mix-blend-mode:multiply">
+        <h3>Bienvenue dans l’aventure (presque) !</h3>
+        <p style="font-size:17px;line-height:1.6;color:var(--muted)">Votre messagerie s’est ouverte avec votre candidature déjà rédigée : il ne vous reste qu’à cliquer sur Envoyer. Rien ne s’est ouvert ? Écrivez-nous à <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>

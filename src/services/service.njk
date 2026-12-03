@@ -1,0 +1,53 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: services
+  size: 1
+  alias: s
+  addAllPagesToCollections: true
+permalink: "/services/{{ s.slug }}/"
+eleventyComputed:
+  title: "{{ s.title }}"
+  description: "{{ s.description }}"
+  crumbs:
+    - name: "Services"
+      url: "/#services"
+    - name: "{{ s.nom }}"
+---
+<div class="wrap">
+  <nav class="crumbs" aria-label="Fil d’Ariane"><a href="/">Accueil</a> › <a href="/#services">Services</a> › {{ s.nom }}</nav>
+  <section class="page-hero">
+    <div class="page-hero__txt">
+      <span class="pill"><span class="blip"></span>Yvelines · Île-de-France · Lyon</span>
+      <h1>{{ s.h1 }}</h1>
+      <p class="hero__p">{{ s.intro }}</p>
+      <div class="hero__cta">
+        <a class="btn btn--accent" href="tel:{{ site.phoneIntl }}">{% include "partials/icon-phone.njk" %}{{ site.phone }}</a>
+        <a class="btn btn--ghost" href="#devis">Demander un devis</a>
+      </div>
+    </div>
+    <div class="page-hero__img"><img src="{{ s.img }}" alt="{{ s.imgAlt }}" width="1400" height="933"></div>
+  </section>
+  <div class="cols">
+    <div><h3>Les signes qui ne trompent pas</h3><ul>{% for x in s.signes %}<li>{{ x }}</li>{% endfor %}</ul></div>
+    <div><h3>Notre méthode</h3><ul>{% for x in s.methode %}<li>{{ x }}</li>{% endfor %}</ul></div>
+  </div>
+  <section class="section" style="padding-top:56px">
+    <div class="prose">
+      <h2>Où intervenons-nous ?</h2>
+      <p>{{ s.lieux }} Nos techniciens certifiés Certibiocide se déplacent dans tout le département des Yvelines, à Paris, dans toute l’Île-de-France et à Lyon.</p>
+    </div>
+    <ul class="links" style="margin-top:8px">{% for c in cities %}<li><a href="/zones/{{ c.slug }}/">{{ s.court }} à {{ c.nom }}</a></li>{% endfor %}</ul>
+    {% set related = [] %}
+    {% for a in collections.articles %}{% if a.data.service == s.slug %}{% set related = (related.push(a), related) %}{% endif %}{% endfor %}
+    {% if related.length %}
+    <div class="prose"><h2>Nos conseils sur le sujet</h2></div>
+    <ul class="links">{% for a in related | limit(6) %}<li><a href="{{ a.url }}">{{ a.data.title }}</a></li>{% endfor %}</ul>
+    {% endif %}
+    <div class="cta-band">
+      <h2>{{ s.court }} ? N’attendez pas que ça s’aggrave.</h2>
+      <a class="btn btn--dark" href="tel:{{ site.phoneIntl }}">{% include "partials/icon-phone.njk" %}{{ site.phone }}</a>
+    </div>
+  </section>
+</div>
+{% include "partials/devis.njk" %}

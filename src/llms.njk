@@ -1,0 +1,23 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# HYGI3D
+
+> HYGI3D est une entreprise française de dératisation, désinsectisation et désinfection (hygiène 3D), activité d’Hygivest. Agence à Villiers-Saint-Frédéric (Yvelines, 78) pour les Yvelines, Paris et l’Île-de-France, et intervention à Lyon et dans la métropole lyonnaise. Techniciens certifiés Certibiocide. Particuliers et professionnels.
+
+- Téléphone : {{ site.phone }}
+- E-mail : {{ site.email }}
+- Siège : {{ site.legal.siege.street }}, {{ site.legal.siege.postalCode }} {{ site.legal.siege.city }} (SASU, SIRET {{ site.legal.siret }})
+- Agence : 5 rue de la Gare, 78640 Villiers-Saint-Frédéric
+- Note Google : {{ site.rating.value }}/5 ({{ site.rating.count }} avis)
+
+## Services
+{% for s in services %}- [{{ s.nom }}]({{ site.url }}/services/{{ s.slug }}/) : {{ s.intro }}
+{% endfor %}
+## Zones d’intervention
+{% for c in cities %}- [{{ c.nom }} ({{ c.cp[0] }})]({{ site.url }}/zones/{{ c.slug }}/)
+{% endfor %}
+## Conseils
+{% for a in collections.articles %}- [{{ a.data.title }}]({{ site.url }}{{ a.url }})
+{% endfor %}

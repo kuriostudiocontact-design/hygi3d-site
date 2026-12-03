@@ -1,0 +1,35 @@
+<section id="devis" class="wrap section">
+  <div class="box">
+    <div class="box__side">
+      <h2>Parlons de votre problème.</h2>
+      <p>Le plus rapide, c’est le téléphone. Sinon, décrivez-nous la situation : votre messagerie prépare l’e-mail, il ne vous reste qu’à l’envoyer.</p>
+      <a class="btn btn--accent" style="align-self:flex-start;font-family:var(--display);font-size:24px" href="tel:{{ site.phoneIntl }}">{{ site.phone }}</a>
+      <ul>
+        <li>{{ zoneLabel or "Yvelines · Île-de-France · Lyon" }}</li>
+        <li>Particuliers · Commerces · Copropriétés · Entreprises</li>
+        <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+        <li><a href="{{ site.linkedin }}" rel="noopener">Suivre HYGI3D sur LinkedIn</a></li>
+      </ul>
+    </div>
+    <div class="box__main" data-sendbox>
+      <form class="form" data-devis>
+        <label>Nom<input class="field" name="nom" autocomplete="name" placeholder="Votre nom"></label>
+        <label>Téléphone<input class="field" type="tel" name="tel" autocomplete="tel" placeholder="06 …"></label>
+        <label>E-mail<input class="field" type="email" name="email" autocomplete="email" placeholder="vous@exemple.fr"></label>
+        <label>Code postal<input class="field" name="cp" autocomplete="postal-code" placeholder="{{ cpExample or '78000' }}"></label>
+        <label class="full">Le problème
+          <select class="field" name="nuisible">
+            <option>Rats ou souris</option><option>Punaises de lit</option><option>Cafards / blattes</option><option>Puces</option><option>Fourmis</option><option>Désinfection</option><option>Je ne sais pas</option>
+          </select></label>
+        <label class="full">Quelques détails (facultatif)<textarea class="field" name="message" rows="4" placeholder="Depuis quand ? Quelles pièces ? Logement ou local pro ?"></textarea></label>
+        <button class="btn btn--dark btn--block" type="submit">Envoyer ma demande par e-mail</button>
+        <p class="small">Vos coordonnées servent uniquement à vous répondre. Rien n’est enregistré sur ce site.</p>
+      </form>
+      <div class="done" role="status">
+        <h3>Votre e-mail est prêt.</h3>
+        <p style="font-size:17px;line-height:1.6;color:var(--muted)">Votre messagerie s’est ouverte avec votre demande déjà rédigée : cliquez sur Envoyer et un technicien HYGI3D vous répond. Rien ne s’est ouvert ? Écrivez à <a href="mailto:{{ site.email }}">{{ site.email }}</a> ou appelez le {{ site.phone }}.</p>
+        <button class="btn btn--ghost" type="button" data-reset style="align-self:flex-start">Nouvelle demande</button>
+      </div>
+    </div>
+  </div>
+</section>

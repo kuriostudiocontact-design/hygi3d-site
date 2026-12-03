@@ -1,0 +1,30 @@
+{
+  "name": "HYGI3D",
+  "url": "https://www.hygi3d.fr",
+  "lang": "fr",
+  "locale": "fr_FR",
+  "tagline": "Dératisation, désinsectisation et désinfection en Île-de-France et à Lyon",
+  "description": "HYGI3D : dératisation, désinsectisation (punaises de lit, cafards) et désinfection dans les Yvelines, à Paris, en Île-de-France et à Lyon. Techniciens certifiés Certibiocide. 06 66 55 10 44.",
+  "phone": "06 66 55 10 44",
+  "phoneIntl": "+33666551044",
+  "email": "contact@hygi3d.fr",
+  "linkedin": "https://www.linkedin.com/company/84056188",
+  "googleReviewsUrl": "https://www.google.com/search?q=HYGI3D+avis",
+  "rating": { "value": "4,7", "count": 31 },
+  "parent": "Hygivest",
+  "legal": {
+    "raisonSociale": "HYGI3D",
+    "forme": "SASU (société par actions simplifiée unipersonnelle)",
+    "capital": "500 €",
+    "siret": "912 390 226 00013",
+    "siren": "912 390 226",
+    "rcs": "RCS Versailles 912 390 226",
+    "directeur": "Cérice Bardeau",
+    "siege": { "street": "25 rue des Vergers", "postalCode": "78580", "city": "Les Alluets-le-Roi" }
+  },
+  "agences": [
+    { "id": "villiers", "nom": "HYGI3D Île-de-France", "street": "5 rue de la Gare", "postalCode": "78640", "city": "Villiers-Saint-Frédéric", "region": "Île-de-France", "lat": 48.8167, "lng": 1.8833 },
+    { "id": "lyon", "nom": "HYGI3D Lyon", "street": null, "postalCode": null, "city": "Lyon", "region": "Auvergne-Rhône-Alpes", "lat": 45.764, "lng": 4.8357 }
+  ],
+  "host": { "name": "Netlify, Inc.", "address": "101 2nd Street, Suite 575, San Francisco, CA 94105, États-Unis", "url": "https://www.netlify.com" }
+}
