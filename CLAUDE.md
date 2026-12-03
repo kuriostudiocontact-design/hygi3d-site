@@ -1,4 +1,4 @@
-# Site HYGI3D (www.hygi3d.fr)
+# Site HYGI3D (hygi3d.fr)
 
 Site vitrine et SEO local de HYGI3D : dératisation, désinsectisation, désinfection. Agence à Villiers-Saint-Frédéric (78), intervention Yvelines / Île-de-France et Lyon. Langue : français, vouvoiement des visiteurs.
 

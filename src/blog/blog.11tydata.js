@@ -14,10 +14,10 @@ export default {
         datePublished: new Date(data.page.date).toISOString().slice(0, 10),
         dateModified: new Date(data.updated || data.page.date).toISOString().slice(0, 10),
         inLanguage: "fr-FR",
-        image: data.image ? "https://www.hygi3d.fr" + data.image : "https://www.hygi3d.fr/assets/img/partage-hygi3d.jpg",
-        author: { "@type": "Organization", name: "HYGI3D", url: "https://www.hygi3d.fr/" },
-        publisher: { "@id": "https://www.hygi3d.fr/#organisation" },
-        mainEntityOfPage: "https://www.hygi3d.fr" + data.page.url
+        image: data.image ? "https://hygi3d.fr" + data.image : "https://hygi3d.fr/assets/img/partage-hygi3d.jpg",
+        author: { "@type": "Organization", name: "HYGI3D", url: "https://hygi3d.fr/" },
+        publisher: { "@id": "https://hygi3d.fr/#organisation" },
+        mainEntityOfPage: "https://hygi3d.fr" + data.page.url
       });
     }
   }

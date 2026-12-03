@@ -5,13 +5,6 @@
 [build.environment]
   NODE_VERSION = "22"
 
-# Redirige hygi3d.fr (sans www) et l'ancienne adresse Netlify vers www.hygi3d.fr
-[[redirects]]
-  from = "https://hygi3d.fr/*"
-  to = "https://www.hygi3d.fr/:splat"
-  status = 301
-  force = true
-
 [[headers]]
   for = "/assets/*"
   [headers.values]
