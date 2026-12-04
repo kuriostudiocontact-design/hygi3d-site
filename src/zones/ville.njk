@@ -8,26 +8,26 @@ pagination:
 permalink: "/zones/{{ ville.slug }}/"
 faqSchema: true
 eleventyComputed:
-  title: "Dératisation, punaises de lit, cafards à {{ ville.nom }} ({{ ville.cp[0] }}) | HYGI3D"
-  description: "Dératisation, désinsectisation (punaises de lit, cafards) et désinfection à {{ ville.nom }} ({{ ville.cp[0] }}) et alentours. Techniciens certifiés Certibiocide. Devis : 06 66 55 10 44."
+  title: "Dératisation, punaises de lit, cafards {{ ville.nom | aVille }} ({{ ville.cp[0] }}) | HYGI3D"
+  description: "Dératisation, désinsectisation (punaises de lit, cafards) et désinfection {{ ville.nom | aVille }} ({{ ville.cp[0] }}) et alentours. Techniciens certifiés Certibiocide. Devis : 06 66 55 10 44."
   zoneLabel: "{{ ville.nom }} · {{ ville.departement }}"
   cpExample: "{{ ville.cp[0] }}"
   crumbs:
     - name: "Zones d’intervention"
       url: "/zones/"
     - name: "{{ ville.nom }}"
-  faqTitle: "Questions sur nos interventions à {{ ville.nom }}"
+  faqTitle: "Questions sur nos interventions {{ ville.nom | aVille }}"
 ---
 {%- set isBase = ville.slug == "villiers-saint-frederic" -%}
 {%- set isLyon = ville.zone == "lyon" -%}
-{%- set agence = "notre agence de Lyon" if isLyon else ("notre agence, ici même à Villiers-Saint-Frédéric" if isBase else "notre agence de Villiers-Saint-Frédéric, au cœur des Yvelines") -%}
+{%- set agence = "notre agence de Lyon" if isLyon else ("notre siège, ici même aux Alluets-le-Roi" if ville.slug == "les-alluets-le-roi" else ("notre agence, ici même à Villiers-Saint-Frédéric" if isBase else "notre agence de Villiers-Saint-Frédéric, au cœur des Yvelines")) -%}
 {%- set cps = ville.cp | join(", ") -%}
 <div class="wrap">
   <nav class="crumbs" aria-label="Fil d’Ariane"><a href="/">Accueil</a> › <a href="/zones/">Zones d’intervention</a> › {{ ville.nom }}</nav>
   <section class="page-hero">
     <div class="page-hero__txt">
       <span class="pill"><span class="blip"></span>{{ ville.departement }} ({{ ville.dep }}){% if ville.epci %} · {{ ville.epci | epciNom }}{% endif %}</span>
-      <h1>Dératisation, punaises de lit et désinfection à {{ ville.nom }}</h1>
+      <h1>Dératisation, punaises de lit et désinfection {{ ville.nom | aVille }}</h1>
       <p class="hero__p">Rats, souris, cafards, punaises de lit… HYGI3D intervient à <strong>{{ ville.nom }} ({{ cps }})</strong> depuis {{ agence }}. Nos techniciens sont certifiés <strong>Certibiocide</strong> et vous expliquent chaque étape, de l’inspection aux conseils de prévention.</p>
       <div class="hero__cta">
         <a class="btn btn--accent" href="tel:{{ site.phoneIntl }}">{% include "partials/icon-phone.njk" %}{{ site.phone }}</a>
@@ -35,17 +35,17 @@ eleventyComputed:
       </div>
       <ul class="checks"><li>✓ Particuliers et professionnels</li><li>✓ {{ site.rating.value }}/5 sur Google</li><li>✓ Devis clair avant intervention</li></ul>
     </div>
-    <div class="page-hero__img"><img src="/assets/img/{{ 'punaises' if pagination.pageNumber % 2 else 'deratisation' }}.jpg" alt="Technicien HYGI3D en intervention à {{ ville.nom }}" width="1400" height="933"></div>
+    <div class="page-hero__img"><img src="/assets/img/{{ 'punaises' if pagination.pageNumber % 2 else 'deratisation' }}.jpg" alt="Technicien HYGI3D en intervention {{ ville.nom | aVille }}" width="1400" height="933"></div>
   </section>
 
   <section>
-    <p class="eyebrow">Nos interventions à {{ ville.nom }}</p>
+    <p class="eyebrow">Nos interventions {{ ville.nom | aVille }}</p>
     <h2 class="h2" style="font-size:clamp(28px,3.4vw,42px)">Quel nuisible vous pose problème ?</h2>
     <div class="grid" style="margin-top:32px">
       {%- for s in services %}
       <article class="card">
         <span class="tag">{{ s.court }}</span>
-        <h3><a href="/services/{{ s.slug }}/">{{ s.nom }} à {{ ville.nom }}</a></h3>
+        <h3><a href="/services/{{ s.slug }}/">{{ s.nom }} {{ ville.nom | aVille }}</a></h3>
         <p>{{ s.intro }}</p>
         <p class="small"><strong>Où :</strong> {{ s.lieux }}</p>
         <a class="card__meta" href="/services/{{ s.slug }}/">Notre méthode →</a>
@@ -56,8 +56,8 @@ eleventyComputed:
 
   <section class="section">
     <div class="prose">
-      <h2>Comment se passe une intervention à {{ ville.nom }} ?</h2>
-      <p>Tout commence par un appel au {{ site.phone }} ou un e-mail : vous nous décrivez ce que vous avez vu, depuis quand et dans quelles pièces. On vous pose quelques questions pour identifier le nuisible, puis on fixe un passage à {{ ville.nom }}.</p>
+      <h2>Comment se passe une intervention {{ ville.nom | aVille }} ?</h2>
+      <p>Tout commence par un appel au {{ site.phone }} ou un e-mail : vous nous décrivez ce que vous avez vu, depuis quand et dans quelles pièces. On vous pose quelques questions pour identifier le nuisible, puis on fixe un passage {{ ville.nom | aVille }}.</p>
       <p>Sur place, le technicien inspecte les lieux pour repérer l’espèce, l’ampleur de l’infestation et son origine. Il vous explique ensuite le traitement adapté : postes d’appâtage sécurisés contre les rats et les souris, gel ciblé contre les cafards, traitement complet de la literie et des recoins contre les punaises de lit, désinfection des surfaces à risque.</p>
       <p>Avant le traitement, vous savez quoi préparer. Après, vous savez quoi surveiller et comment éviter que les nuisibles reviennent. Si nécessaire, un passage de contrôle est prévu.</p>
       {% if ville.voisins.length %}
@@ -79,7 +79,7 @@ eleventyComputed:
     </ul>
 
     <div class="cta-band">
-      <h2>Un problème de nuisibles à {{ ville.nom }} ? Parlons-en maintenant.</h2>
+      <h2>Un problème de nuisibles {{ ville.nom | aVille }} ? Parlons-en maintenant.</h2>
       <a class="btn btn--dark" href="tel:{{ site.phoneIntl }}">{% include "partials/icon-phone.njk" %}{{ site.phone }}</a>
     </div>
   </section>

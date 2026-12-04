@@ -1,3 +1,10 @@
+export function aVille(nom) {
+  if (nom.startsWith("Les ")) return "aux " + nom.slice(4);
+  if (nom.startsWith("Le ")) return "au " + nom.slice(3);
+  if (nom.startsWith("La ")) return "à la " + nom.slice(3);
+  return "à " + nom;
+}
+
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addPassthroughCopy({ "src/assets/img/favicon.png": "favicon.png" });
@@ -23,6 +30,9 @@ export default function (eleventyConfig) {
       .replace(/^CU /, "Communauté urbaine ")
       .replace(/^CC /, "Communauté de communes ");
   });
+
+  // "à Versailles", "au Chesnay-Rocquencourt", "aux Alluets-le-Roi"
+  eleventyConfig.addFilter("aVille", aVille);
 
   eleventyConfig.addFilter("absoluteUrl", (path, base) => new URL(path, base).toString());
   eleventyConfig.addFilter("json", (v) => JSON.stringify(v));

@@ -26,6 +26,32 @@
   ]
  },
  {
+  "nom": "Les Alluets-le-Roi",
+  "slug": "les-alluets-le-roi",
+  "cp": [
+   "78580"
+  ],
+  "insee": "78010",
+  "population": 1390,
+  "departement": "Yvelines",
+  "dep": "78",
+  "region": "Île-de-France",
+  "zone": "idf",
+  "epci": "CU Grand Paris Seine et Oise",
+  "voisins": [
+   "Mantes-la-Jolie",
+   "Poissy",
+   "Conflans-Sainte-Honorine",
+   "Les Mureaux",
+   "Mantes-la-Ville",
+   "Achères",
+   "Carrières-sous-Poissy",
+   "Limay",
+   "Verneuil-sur-Seine",
+   "Andrésy"
+  ]
+ },
+ {
   "nom": "Versailles",
   "slug": "versailles",
   "cp": [

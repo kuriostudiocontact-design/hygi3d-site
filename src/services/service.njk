@@ -37,7 +37,7 @@ eleventyComputed:
       <h2>Où intervenons-nous ?</h2>
       <p>{{ s.lieux }} Nos techniciens certifiés Certibiocide se déplacent dans tout le département des Yvelines, à Paris, dans toute l’Île-de-France et à Lyon.</p>
     </div>
-    <ul class="links" style="margin-top:8px">{% for c in cities %}<li><a href="/zones/{{ c.slug }}/">{{ s.court }} à {{ c.nom }}</a></li>{% endfor %}</ul>
+    <ul class="links" style="margin-top:8px">{% for c in cities %}<li><a href="/zones/{{ c.slug }}/">{{ s.court }} {{ c.nom | aVille }}</a></li>{% endfor %}</ul>
     {% set related = [] %}
     {% for a in collections.articles %}{% if a.data.service == s.slug %}{% set related = (related.push(a), related) %}{% endif %}{% endfor %}
     {% if related.length %}
