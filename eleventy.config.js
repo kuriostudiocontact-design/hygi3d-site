@@ -9,6 +9,24 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addPassthroughCopy({ "src/assets/img/favicon.png": "favicon.png" });
 
+  // Photos : sert la version WebP (plus légère) et une version réduite pour les petits écrans.
+  // Les JPG restent pour les aperçus de partage (og:image) et les données structurées.
+  const PHOTOS = {
+    deratisation: [1400, 800, "(max-width:640px) 100vw, (max-width:1100px) 50vw, 600px"],
+    desinfection: [1400, 800, "(max-width:640px) 100vw, (max-width:1100px) 50vw, 600px"],
+    punaises: [1400, 800, "(max-width:640px) 100vw, (max-width:1100px) 50vw, 600px"],
+    portrait: [820, 480, "(max-width:640px) 86vw, 440px"],
+    intervention: [1774, 800, "(max-width:1200px) 100vw, 1150px"],
+  };
+  eleventyConfig.addTransform("photos-webp", function (html) {
+    if (!(this.page.outputPath || "").endsWith(".html")) return html;
+    return html.replace(/<img([^>]*?) src="\/assets\/img\/([a-z]+)\.jpg"/g, (m, before, name) => {
+      const p = PHOTOS[name];
+      if (!p) return m;
+      return `<img${before} src="/assets/img/${name}.webp" srcset="/assets/img/${name}-${p[1]}.webp ${p[1]}w, /assets/img/${name}.webp ${p[0]}w" sizes="${p[2]}"`;
+    });
+  });
+
   // Articles du blog, du plus récent au plus ancien
   eleventyConfig.addCollection("articles", (api) =>
     api.getFilteredByGlob("src/blog/*.md").sort((a, b) => b.date - a.date)

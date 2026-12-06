@@ -2,7 +2,8 @@
   <div class="box">
     <div class="box__side">
       <h2>Parlons de votre problème.</h2>
-      <p>Le plus rapide, c’est le téléphone. Sinon, décrivez-nous la situation : votre messagerie prépare l’e-mail, il ne vous reste qu’à l’envoyer.</p>
+      <p>Le plus rapide, c’est le téléphone. Sinon, laissez-nous vos coordonnées : on vous rappelle.</p>
+      <p class="devis-note"><strong>{{ site.devis.court }}.</strong> {{ site.devis.long | replace("Le devis par téléphone est gratuit. ", "") }}</p>
       <a class="btn btn--accent" style="align-self:flex-start;font-family:var(--display);font-size:24px" href="tel:{{ site.phoneIntl }}">{{ site.phone }}</a>
       <ul>
         <li>{{ zoneLabel or "Yvelines · Île-de-France · Lyon" }}</li>
@@ -12,22 +13,25 @@
       </ul>
     </div>
     <div class="box__main" data-sendbox>
-      <form class="form" data-devis>
-        <label>Nom<input class="field" name="nom" autocomplete="name" placeholder="Votre nom"></label>
-        <label>Téléphone<input class="field" type="tel" name="tel" autocomplete="tel" placeholder="06 …"></label>
+      <form class="form" name="devis" method="POST" action="/merci/" data-netlify="true" netlify-honeypot="bot-field" data-devis>
+        <input type="hidden" name="form-name" value="devis">
+        <input type="hidden" name="page" value="{{ page.url }}">
+        <p hidden><label>Ne pas remplir<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <label>Nom<input class="field" name="nom" autocomplete="name" placeholder="Votre nom" required></label>
+        <label>Téléphone<input class="field" type="tel" name="tel" autocomplete="tel" placeholder="06 …" required></label>
         <label>E-mail<input class="field" type="email" name="email" autocomplete="email" placeholder="vous@exemple.fr"></label>
-        <label>Code postal<input class="field" name="cp" autocomplete="postal-code" placeholder="{{ cpExample or '78000' }}"></label>
+        <label>Code postal<input class="field" name="cp" autocomplete="postal-code" inputmode="numeric" placeholder="{{ cpExample or '78000' }}"></label>
         <label class="full">Le problème
           <select class="field" name="nuisible">
             <option>Rats ou souris</option><option>Punaises de lit</option><option>Cafards / blattes</option><option>Puces</option><option>Fourmis</option><option>Désinfection</option><option>Je ne sais pas</option>
           </select></label>
         <label class="full">Quelques détails (facultatif)<textarea class="field" name="message" rows="4" placeholder="Depuis quand ? Quelles pièces ? Logement ou local pro ?"></textarea></label>
-        <button class="btn btn--dark btn--block" type="submit">Envoyer ma demande par e-mail</button>
-        <p class="small">Vos coordonnées servent uniquement à vous répondre. Rien n’est enregistré sur ce site.</p>
+        <button class="btn btn--dark btn--block" type="submit">Envoyer ma demande</button>
+        <p class="small">Vos coordonnées servent uniquement à vous recontacter au sujet de votre demande. <a href="/mentions-legales/#donnees">En savoir plus</a></p>
       </form>
       <div class="done" role="status">
-        <h3>Votre e-mail est prêt.</h3>
-        <p style="font-size:17px;line-height:1.6;color:var(--muted)">Votre messagerie s’est ouverte avec votre demande déjà rédigée : cliquez sur Envoyer et un technicien HYGI3D vous répond. Rien ne s’est ouvert ? Écrivez à <a href="mailto:{{ site.email }}">{{ site.email }}</a> ou appelez le {{ site.phone }}.</p>
+        <h3>Merci, votre demande est bien envoyée.</h3>
+        <p style="font-size:17px;line-height:1.6;color:var(--muted)">Un technicien HYGI3D vous recontacte rapidement. Si c’est urgent, appelez-nous directement au <a href="tel:{{ site.phoneIntl }}">{{ site.phone }}</a>.</p>
         <button class="btn btn--ghost" type="button" data-reset style="align-self:flex-start">Nouvelle demande</button>
       </div>
     </div>

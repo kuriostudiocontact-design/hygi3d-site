@@ -10,7 +10,10 @@
   "email": "contact@hygi3d.fr",
   "linkedin": "https://www.linkedin.com/company/84056188",
   "googleReviewsUrl": "https://www.google.com/search?q=HYGI3D+avis",
-  "rating": { "value": "4,7", "count": 31 },
+  "rating": {
+    "value": "4,7",
+    "count": 31
+  },
   "parent": "Hygivest",
   "legal": {
     "raisonSociale": "HYGI3D",
@@ -20,11 +23,41 @@
     "siren": "912 390 226",
     "rcs": "RCS Versailles 912 390 226",
     "directeur": "Cérice Bardeau",
-    "siege": { "street": "25 rue des Vergers", "postalCode": "78580", "city": "Les Alluets-le-Roi" }
+    "siege": {
+      "street": "25 rue des Vergers",
+      "postalCode": "78580",
+      "city": "Les Alluets-le-Roi"
+    }
   },
   "agences": [
-    { "id": "villiers", "nom": "HYGI3D Île-de-France", "street": "5 rue de la Gare", "postalCode": "78640", "city": "Villiers-Saint-Frédéric", "region": "Île-de-France", "lat": 48.8167, "lng": 1.8833 },
-    { "id": "lyon", "nom": "HYGI3D Lyon", "street": null, "postalCode": null, "city": "Lyon", "region": "Auvergne-Rhône-Alpes", "lat": 45.764, "lng": 4.8357 }
+    {
+      "id": "villiers",
+      "nom": "HYGI3D Île-de-France",
+      "street": "5 rue de la Gare",
+      "postalCode": "78640",
+      "city": "Villiers-Saint-Frédéric",
+      "region": "Île-de-France",
+      "lat": 48.8167,
+      "lng": 1.8833
+    },
+    {
+      "id": "lyon",
+      "nom": "HYGI3D Lyon",
+      "street": null,
+      "postalCode": null,
+      "city": "Lyon",
+      "region": "Auvergne-Rhône-Alpes",
+      "lat": 45.764,
+      "lng": 4.8357
+    }
   ],
-  "host": { "name": "Netlify, Inc.", "address": "101 2nd Street, Suite 575, San Francisco, CA 94105, États-Unis", "url": "https://www.netlify.com" }
+  "host": {
+    "name": "Netlify, Inc.",
+    "address": "101 2nd Street, Suite 575, San Francisco, CA 94105, États-Unis",
+    "url": "https://www.netlify.com"
+  },
+  "devis": {
+    "court": "Devis gratuit par téléphone",
+    "long": "Le devis par téléphone est gratuit. Si une visite sur place est nécessaire pour l’établir, elle coûte 70 € TTC, déduits de la facture finale si vous acceptez le devis."
+  }
 }

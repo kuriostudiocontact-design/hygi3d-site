@@ -13,7 +13,7 @@ faqSchema: true
       <a class="btn btn--accent" href="tel:{{ site.phoneIntl }}">{% include "partials/icon-phone.njk" %}Appeler le {{ site.phone }}</a>
       <a class="btn btn--ghost" href="#diagnostic">Faire mon diagnostic →</a>
     </div>
-    <ul class="checks"><li>✓ Certibiocide à jour</li><li>✓ Yvelines, Île-de-France &amp; Lyon</li><li>✓ {{ site.rating.value }}/5 sur Google ({{ site.rating.count }} avis)</li></ul>
+    <ul class="checks"><li>✓ Certibiocide à jour</li><li>✓ {{ site.devis.court }}</li><li>✓ Yvelines, Île-de-France &amp; Lyon</li><li>✓ {{ site.rating.value }}/5 sur Google ({{ site.rating.count }} avis)</li></ul>
   </div>
   <div class="hero__media">
     <div class="portrait">
@@ -113,6 +113,11 @@ faqSchema: true
 </section>
 
 {% include "partials/zones-map.njk" %}
-{% include "partials/questionnaire.njk" %}
+<section class="wrap section">
+  <div class="cta-band">
+    <h2>HYGI3D recrute partout en France : techniciens, commerciaux, entrepreneurs.</h2>
+    <a class="btn btn--dark" href="/nous-rejoindre/">Rejoindre l’aventure →</a>
+  </div>
+</section>
 {% include "partials/faq.njk" %}
 {% include "partials/devis.njk" %}

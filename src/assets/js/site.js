@@ -1,4 +1,4 @@
-/* HYGI3D — interactions : diagnostic, formulaires e-mail, questionnaire */
+/* HYGI3D — interactions : diagnostic, formulaires, questionnaire, menu mobile */
 (function () {
   var EMAIL = "contact@hygi3d.fr";
   var $ = function (s, r) { return (r || document).querySelector(s); };
@@ -55,17 +55,28 @@
     render();
   }
 
-  /* ---------- Formulaire de devis -> e-mail pré-rempli ---------- */
+  /* ---------- Envoi des formulaires (Netlify Forms), repli sur un e-mail pré-rempli ---------- */
+  function sendForm(form) {
+    var body = new URLSearchParams(new FormData(form)).toString();
+    return fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: body })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); });
+  }
+
+  /* ---------- Formulaire de devis ---------- */
   $$("form[data-devis]").forEach(function (f) {
     f.addEventListener("submit", function (e) {
       e.preventDefault();
+      var btn = f.querySelector("[type=submit]");
+      btn.disabled = true;
       var g = function (n) { return (f.elements[n] && f.elements[n].value || "").trim(); };
-      var url = mailto("Demande de devis – " + g("nuisible") + (g("cp") ? " – " + g("cp") : ""), [
-        "Bonjour HYGI3D,", "", "Je souhaite un devis.", "",
-        "Nom : " + g("nom"), "Téléphone : " + g("tel"), "E-mail : " + g("email"), "Code postal : " + g("cp"),
-        "Problème : " + g("nuisible"), "", "Détails : " + g("message")]);
-      window.location.href = url;
-      f.closest("[data-sendbox]").classList.add("is-sent");
+      sendForm(f).then(function () {
+        f.closest("[data-sendbox]").classList.add("is-sent"); f.reset();
+      }).catch(function () {
+        window.location.href = mailto("Demande de devis – " + g("nuisible") + (g("cp") ? " – " + g("cp") : ""), [
+          "Bonjour HYGI3D,", "", "Je souhaite un devis.", "",
+          "Nom : " + g("nom"), "Téléphone : " + g("tel"), "E-mail : " + g("email"), "Code postal : " + g("cp"),
+          "Problème : " + g("nuisible"), "", "Détails : " + g("message")]);
+      }).then(function () { btn.disabled = false; });
     });
   });
   $$("[data-reset]").forEach(function (b) {
@@ -92,15 +103,36 @@
     chooser($("[data-group=region]", join), function (v) { j.region = v; });
     $("[data-j=back]", join).addEventListener("click", function () { j.step = Math.max(1, j.step - 1); show(); });
     $("[data-j=next]", join).addEventListener("click", function () { j.step = Math.min(4, j.step + 1); show(); });
+    var jform = join.querySelector("form");
+    var setH = function (n, v) { jform.elements[n].value = v; };
     $("[data-j=send]", join).addEventListener("click", function () {
-      var g = function (n) { var el = join.querySelector("[name=" + n + "]"); return el ? el.value.trim() : ""; };
-      window.location.href = mailto("Candidature HYGI3D – " + j.profil + (j.region ? " – " + j.region : ""), [
-        "Bonjour HYGI3D,", "", "Je souhaite rejoindre l’aventure.", "",
-        "Profil : " + j.profil, "Expérience 3D : " + (j.exp || "—"), "Certibiocide : " + (j.certi || "—"),
-        "Région : " + (j.region || "—"), "Ville / secteur : " + g("ville"), "",
-        "Nom : " + g("cnom"), "Téléphone : " + g("ctel"), "E-mail : " + g("cemail"), "", "Motivation : " + g("motivation")]);
-      join.classList.add("is-sent");
+      var req = [jform.elements.cnom, jform.elements.ctel];
+      for (var i = 0; i < req.length; i++) { if (!req[i].value.trim()) { req[i].reportValidity(); req[i].focus(); return; } }
+      setH("profil", j.profil); setH("experience", j.exp); setH("certibiocide", j.certi); setH("region", j.region);
+      var g = function (n) { var el = jform.elements[n]; return el ? el.value.trim() : ""; };
+      var btn = this; btn.disabled = true;
+      sendForm(jform).then(function () { join.classList.add("is-sent"); }).catch(function () {
+        window.location.href = mailto("Candidature HYGI3D – " + j.profil + (j.region ? " – " + j.region : ""), [
+          "Bonjour HYGI3D,", "", "Je souhaite rejoindre l’aventure.", "",
+          "Profil : " + j.profil, "Expérience 3D : " + (j.exp || "—"), "Certibiocide : " + (j.certi || "—"),
+          "Région : " + (j.region || "—"), "Ville / secteur : " + g("ville"), "",
+          "Nom : " + g("cnom"), "Téléphone : " + g("ctel"), "E-mail : " + g("cemail"), "", "Motivation : " + g("motivation")]);
+      }).then(function () { btn.disabled = false; });
     });
     show();
+  }
+
+  /* ---------- Barre mobile : lien devis vers l'accueil si la page n'a pas de formulaire ---------- */
+  if (!document.getElementById("devis")) $$('a[href="#devis"]').forEach(function (a) { a.setAttribute("href", "/#devis"); });
+
+  /* ---------- Menu mobile ---------- */
+  var tog = $("[data-menu]");
+  if (tog) {
+    tog.addEventListener("click", function () {
+      var open = document.body.classList.toggle("menu-open");
+      tog.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    $$(".nav a").forEach(function (a) { a.addEventListener("click", function () {
+      document.body.classList.remove("menu-open"); tog.setAttribute("aria-expanded", "false"); }); });
   }
 })();

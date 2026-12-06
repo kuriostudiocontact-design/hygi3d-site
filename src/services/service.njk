@@ -25,6 +25,7 @@ eleventyComputed:
         <a class="btn btn--accent" href="tel:{{ site.phoneIntl }}">{% include "partials/icon-phone.njk" %}{{ site.phone }}</a>
         <a class="btn btn--ghost" href="#devis">Demander un devis</a>
       </div>
+      <ul class="checks"><li>✓ Certibiocide à jour</li><li>✓ {{ site.devis.court }}</li><li>✓ {{ site.rating.value }}/5 sur Google</li></ul>
     </div>
     <div class="page-hero__img"><img src="{{ s.img }}" alt="{{ s.imgAlt }}" width="1400" height="933"></div>
   </section>
