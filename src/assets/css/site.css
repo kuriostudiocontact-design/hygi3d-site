@@ -259,7 +259,7 @@ p{margin:0}
 .jstep .form{display:flex;flex-wrap:wrap;gap:16px}
 img{height:auto}
 [hidden]{display:none!important}
-.grid .card{flex-basis:240px}
+.grid .card{flex-basis:300px}
 @media (max-width:640px){
   .flag__label{display:none}
   .nav{gap:4px 14px;font-size:14px}
@@ -291,3 +291,6 @@ img{height:auto}
   body{padding-bottom:78px}
   section[id],[id=questionnaire]{scroll-margin-top:84px}
 }
+.grid--2 .card{flex-basis:420px}
+.box__side .btn--sms{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55);text-decoration:none;font-size:15px;min-height:46px}
+.box__side .btn--sms:hover{color:#fff}

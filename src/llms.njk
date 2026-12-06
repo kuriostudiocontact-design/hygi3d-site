@@ -15,6 +15,9 @@ eleventyExcludeFromCollections: true
 ## Services
 {% for s in services %}- [{{ s.nom }}]({{ site.url }}/services/{{ s.slug }}/) : {{ s.intro }}
 {% endfor %}
+## Professionnels
+- [Professionnels]({{ site.url }}/professionnels/) : restaurants, commerces alimentaires, syndics et copropriétés, bailleurs, bureaux et entrepôts.
+
 ## Zones d’intervention
 {% for c in cities %}- [{{ c.nom }} ({{ c.cp[0] }})]({{ site.url }}/zones/{{ c.slug }}/)
 {% endfor %}

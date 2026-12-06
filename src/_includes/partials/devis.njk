@@ -5,6 +5,7 @@
       <p>Le plus rapide, c’est le téléphone. Sinon, laissez-nous vos coordonnées : on vous rappelle.</p>
       <p class="devis-note"><strong>{{ site.devis.court }}.</strong> {{ site.devis.long | replace("Le devis par téléphone est gratuit. ", "") }}</p>
       <a class="btn btn--accent" style="align-self:flex-start;font-family:var(--display);font-size:24px" href="tel:{{ site.phoneIntl }}">{{ site.phone }}</a>
+      <a class="btn btn--ghost btn--sms" style="align-self:flex-start" href="{{ site.smsPhoto }}" data-track="sms">📷 Envoyer une photo par SMS</a>
       <ul>
         <li>{{ zoneLabel or "Yvelines · Île-de-France · Lyon" }}</li>
         <li>Particuliers · Commerces · Copropriétés · Entreprises</li>
@@ -24,6 +25,10 @@
         <label class="full">Le problème
           <select class="field" name="nuisible">
             <option>Rats ou souris</option><option>Punaises de lit</option><option>Cafards / blattes</option><option>Puces</option><option>Fourmis</option><option>Désinfection</option><option>Je ne sais pas</option>
+          </select></label>
+        <label class="full">Comment nous avez-vous connus ? (facultatif)
+          <select class="field" name="origine">
+            <option value="">Choisir…</option><option>Recherche Google</option><option>Google Maps</option><option>Pages Jaunes</option><option>Bouche-à-oreille</option><option>Véhicule HYGI3D</option><option>LinkedIn</option><option>Intelligence artificielle (ChatGPT, Claude…)</option><option>Autre</option>
           </select></label>
         <label class="full">Quelques détails (facultatif)<textarea class="field" name="message" rows="4" placeholder="Depuis quand ? Quelles pièces ? Logement ou local pro ?"></textarea></label>
         <button class="btn btn--dark btn--block" type="submit">Envoyer ma demande</button>

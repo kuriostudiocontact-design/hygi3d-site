@@ -27,10 +27,10 @@
     punaises: { label: "Punaises de lit", service: "Désinsectisation", url: "/services/punaises-de-lit/",
       signs: "Piqûres groupées ou en ligne au réveil, petites taches noires sur le matelas et le sommier, traces de sang sur les draps.",
       method: "Inspection pièce par pièce, traitement de la literie, des plinthes et du mobilier, avec une fiche de préparation avant notre passage." },
-    puces: { label: "Puces", service: "Désinsectisation", url: "/services/punaises-de-lit/",
+    puces: { label: "Puces", service: "Désinsectisation", url: "/services/puces/",
       signs: "Piqûres aux chevilles, animaux qui se grattent sans arrêt, petits points noirs sur les tapis ou les couchages.",
       method: "Traitement des sols, tapis et couchages, en coordination avec le traitement de vos animaux par le vétérinaire." },
-    fourmis: { label: "Fourmis", service: "Désinsectisation", url: "/services/cafards/",
+    fourmis: { label: "Fourmis", service: "Désinsectisation", url: "/services/fourmis/",
       signs: "Colonnes de fourmis le long des plinthes, dans les placards ou près des points d’eau.",
       method: "On remonte la piste jusqu’au nid et on applique un appât qui détruit la colonie entière, pas seulement les ouvrières." },
     desinf: { label: "Désinfection", service: "Désinfection", url: "/services/desinfection/",
@@ -124,6 +124,17 @@
 
   /* ---------- Barre mobile : lien devis vers l'accueil si la page n'a pas de formulaire ---------- */
   if (!document.getElementById("devis")) $$('a[href="#devis"]').forEach(function (a) { a.setAttribute("href", "/#devis"); });
+
+  /* ---------- Comptage anonyme des clics « Appeler » et « SMS » (formulaire Netlify « clics ») ---------- */
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="sms:"]');
+    if (!a || !navigator.sendBeacon) return;
+    var zone = a.closest(".mbar") ? "barre-mobile" : a.closest(".topbar") ? "menu" : a.closest("footer") ? "pied-de-page" : a.closest(".hero, .page-hero") ? "haut-de-page"
+      : (a.closest("section[id]") || {}).id || (a.closest("section") ? "section" : "autre");
+    var body = new URLSearchParams({ "form-name": "clics", type: a.href.indexOf("sms:") === 0 ? "sms" : "appel",
+      page: location.pathname, emplacement: zone }).toString();
+    try { navigator.sendBeacon("/", new Blob([body], { type: "application/x-www-form-urlencoded" })); } catch (err) {}
+  });
 
   /* ---------- Menu mobile ---------- */
   var tog = $("[data-menu]");

@@ -11,6 +11,7 @@ Site vitrine et SEO local de HYGI3D : dératisation, désinsectisation, désinfe
 - Sitemap, robots.txt et llms.txt sont générés automatiquement.
 - Formulaires (devis, candidature) : Netlify Forms (gratuit sur l'offre à crédits), envoi en JavaScript avec repli sur un e-mail pré-rempli. Page de remerciement `/merci/` (noindex).
 - Polices hébergées dans `src/assets/fonts/` ; photos servies en WebP par un transform Eleventy (les JPG restent pour og:image).
+- Mesure : formulaire caché Netlify « clics » (clics sur tel: et sms:, page + emplacement) ; champ « origine » dans le devis. Lien court `/avis` (redirection dans netlify.toml, imprimé en QR code) : changer seulement la destination quand la fiche Google sera récupérée.
 - Chaque déploiement coûte 15 crédits sur 300/mois : regrouper les modifications en un seul push.
 
 ## Règles de contenu (importantes)

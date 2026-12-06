@@ -1,0 +1,84 @@
+---
+layout: layouts/base.njk
+title: "Dératisation et désinsectisation pour les professionnels : restaurants, syndics, bureaux | HYGI3D"
+description: "Restaurants, commerces, copropriétés, bailleurs, bureaux : HYGI3D traite rats, souris, cafards et punaises de lit dans les Yvelines, en Île-de-France et à Lyon."
+faqSchema: true
+faqTitle: "Questions des professionnels"
+faqItems:
+  - q: "Intervenez-vous en dehors des heures d’ouverture ?"
+    a: "Dites-nous vos contraintes d’horaires quand vous nous appelez : on en tient compte pour planifier l’intervention, afin de gêner le moins possible votre activité."
+  - q: "Mon restaurant doit-il avoir un plan de lutte contre les nuisibles ?"
+    a: "Le règlement européen sur l’hygiène des denrées alimentaires (CE n° 852/2004) impose aux établissements alimentaires de mettre en place des procédures adaptées pour lutter contre les nuisibles. Elles font partie de votre plan de maîtrise sanitaire. Nous pouvons intervenir et vous conseiller sur les points sensibles de votre établissement."
+  - q: "Qui doit payer le traitement dans une copropriété ?"
+    a: "Dans les parties communes (caves, locaux poubelles, gaines, vide-ordures), c’est en général au syndicat des copropriétaires, par l’intermédiaire du syndic, de faire intervenir un professionnel. Dans un logement, cela dépend de l’origine de l’infestation et du bail : en cas de doute, renseignez-vous auprès de l’ADIL."
+  - q: "Le devis est-il gratuit pour un professionnel ?"
+    a: "Oui par téléphone. Si une visite sur place est nécessaire pour établir le devis, elle coûte 70 € TTC, déduits de la facture finale si vous acceptez le devis."
+  - q: "Proposez-vous un suivi régulier ?"
+    a: "Chaque situation est différente : appelez-nous au 06 66 55 10 44 pour parler de vos besoins, qu’il s’agisse d’une intervention ponctuelle ou d’un suivi dans la durée."
+crumbs:
+  - name: "Professionnels"
+zoneLabel: "Professionnels · Yvelines · Île-de-France · Lyon"
+---
+<div class="wrap">
+  <nav class="crumbs" aria-label="Fil d’Ariane"><a href="/">Accueil</a> › Professionnels</nav>
+  <section class="page-hero">
+    <div class="page-hero__txt">
+      <span class="pill"><span class="blip"></span>Restaurants · Commerces · Copropriétés · Bureaux</span>
+      <h1>Dératisation et désinsectisation pour les professionnels</h1>
+      <p class="hero__p">Un rat dans une réserve, des cafards en cuisine, des punaises de lit dans un appartement loué : pour un professionnel, chaque jour compte. HYGI3D intervient dans les <strong>Yvelines</strong>, en <strong>Île-de-France</strong> et à <strong>Lyon</strong>, avec des techniciens certifiés <strong>Certibiocide</strong>.</p>
+      <div class="hero__cta">
+        <a class="btn btn--accent" href="tel:{{ site.phoneIntl }}">{% include "partials/icon-phone.njk" %}{{ site.phone }}</a>
+        <a class="btn btn--ghost" href="#devis">Demander un devis</a>
+      </div>
+      <ul class="checks"><li>✓ Certibiocide à jour</li><li>✓ {{ site.devis.court }}</li><li>✓ {{ site.rating.value }}/5 sur Google</li></ul>
+    </div>
+    <div class="page-hero__img"><img src="/assets/img/desinfection.jpg" alt="Technicien HYGI3D traitant une cuisine professionnelle" width="1400" height="933"></div>
+  </section>
+
+  <section>
+    <p class="eyebrow">Pour qui ?</p>
+    <h2 class="h2" style="font-size:clamp(28px,3.4vw,42px)">Des besoins différents selon votre activité</h2>
+    <div class="grid grid--2" style="margin-top:32px">
+      <article class="card">
+        <span class="tag">Alimentaire</span>
+        <h3>Restaurants et commerces alimentaires</h3>
+        <p>Cafards en cuisine, souris en réserve, fourmis près des points d’eau. La lutte contre les nuisibles fait partie de votre plan de maîtrise sanitaire : on traite, et on vous montre les points sensibles de votre établissement.</p>
+        <a class="card__meta" href="/services/cafards/">Cafards et blattes →</a>
+      </article>
+      <article class="card">
+        <span class="tag">Immeubles</span>
+        <h3>Syndics et copropriétés</h3>
+        <p>Caves, locaux poubelles, vide-ordures, gaines techniques : les parties communes sont souvent le point de départ. Dératisation, désinsectisation et désinfection des espaces partagés.</p>
+        <a class="card__meta" href="/services/deratisation/">Dératisation →</a>
+      </article>
+      <article class="card">
+        <span class="tag">Location</span>
+        <h3>Bailleurs et agences immobilières</h3>
+        <p>Depuis la loi ELAN de 2018, un logement loué doit être exempt d’espèces nuisibles et parasites. Punaises de lit, cafards, puces : on intervient entre deux locataires ou pendant la location.</p>
+        <a class="card__meta" href="/services/punaises-de-lit/">Punaises de lit →</a>
+      </article>
+      <article class="card">
+        <span class="tag">Entreprises</span>
+        <h3>Bureaux, entrepôts, locaux d’activité</h3>
+        <p>Rongeurs dans un entrepôt, insectes dans une salle de pause, désinfection d’un local : on adapte le traitement à vos locaux et à vos équipes.</p>
+        <a class="card__meta" href="/services/desinfection/">Désinfection →</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="prose">
+      <h2>Comment on travaille avec vous</h2>
+      <p><strong>Un premier échange par téléphone.</strong> Vous nous décrivez la situation : type de local, nuisible observé, depuis quand. Le devis par téléphone est gratuit.</p>
+      <p><strong>Une visite si besoin.</strong> Si le devis demande de voir les lieux, la visite coûte 70 € TTC, déduits de la facture finale si vous acceptez le devis.</p>
+      <p><strong>Une intervention planifiée avec vous.</strong> Dites-nous vos contraintes d’horaires : on en tient compte pour gêner le moins possible votre activité, vos clients ou vos résidents.</p>
+      <p><strong>Des conseils pour la suite.</strong> Après le traitement, on vous explique quoi surveiller et comment éviter le retour des nuisibles, et on prévoit un passage de contrôle si nécessaire.</p>
+    </div>
+    <div class="cta-band">
+      <h2>Un problème de nuisibles dans vos locaux ? Parlons-en.</h2>
+      <a class="btn btn--dark" href="tel:{{ site.phoneIntl }}">{% include "partials/icon-phone.njk" %}{{ site.phone }}</a>
+    </div>
+  </section>
+</div>
+{% include "partials/faq.njk" %}
+{% include "partials/devis.njk" %}

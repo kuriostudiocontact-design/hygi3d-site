@@ -59,5 +59,6 @@
   "devis": {
     "court": "Devis gratuit par téléphone",
     "long": "Le devis par téléphone est gratuit. Si une visite sur place est nécessaire pour l’établir, elle coûte 70 € TTC, déduits de la facture finale si vous acceptez le devis."
-  }
+  },
+  "smsPhoto": "sms:+33666551044?&body=Bonjour%20HYGI3D%2C%20voici%20une%20photo%20du%20nuisible%20que%20j%E2%80%99ai%20trouv%C3%A9%20%3A%20"
 }

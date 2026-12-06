@@ -5,6 +5,19 @@
 [build.environment]
   NODE_VERSION = "22"
 
+# Lien court pour les avis (QR code imprimé) : changer la destination ici quand la fiche Google sera récupérée
+[[redirects]]
+  from = "/avis"
+  to = "https://www.google.com/search?q=HYGI3D+avis"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/avis/"
+  to = "https://www.google.com/search?q=HYGI3D+avis"
+  status = 302
+  force = true
+
 [[headers]]
   for = "/assets/*"
   [headers.values]

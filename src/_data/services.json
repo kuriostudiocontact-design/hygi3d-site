@@ -9,8 +9,18 @@
     "img": "/assets/img/deratisation.jpg",
     "imgAlt": "Technicien HYGI3D installant un poste d’appâtage sécurisé dans une cave",
     "intro": "Rats et souris abîment les câbles et les denrées, salissent les lieux et peuvent transmettre des maladies. Plus on agit tôt, plus le traitement est simple.",
-    "signes": ["Crottes le long des murs et dans les placards", "Traces de grignotage sur les emballages, les câbles ou les portes", "Bruits de grattement dans les cloisons ou le plafond, surtout la nuit", "Odeur d’urine persistante, traces grasses le long des passages"],
-    "methode": ["Inspection des points d’entrée, des zones de passage et des nids", "Pose de postes d’appâtage sécurisés, hors de portée des enfants et des animaux", "Conseils de rebouchage et de rangement pour couper l’accès aux rongeurs", "Passage de contrôle et ajustement si nécessaire"],
+    "signes": [
+      "Crottes le long des murs et dans les placards",
+      "Traces de grignotage sur les emballages, les câbles ou les portes",
+      "Bruits de grattement dans les cloisons ou le plafond, surtout la nuit",
+      "Odeur d’urine persistante, traces grasses le long des passages"
+    ],
+    "methode": [
+      "Inspection des points d’entrée, des zones de passage et des nids",
+      "Pose de postes d’appâtage sécurisés, hors de portée des enfants et des animaux",
+      "Conseils de rebouchage et de rangement pour couper l’accès aux rongeurs",
+      "Passage de contrôle et ajustement si nécessaire"
+    ],
     "lieux": "Logements, caves, parkings, restaurants, commerces, copropriétés, entrepôts."
   },
   {
@@ -23,8 +33,18 @@
     "img": "/assets/img/punaises.jpg",
     "imgAlt": "Technicienne HYGI3D inspectant les coutures d’un matelas à la lampe",
     "intro": "Les punaises de lit se cachent dans les coutures, les sommiers, les plinthes et les meubles. Les produits du commerce suffisent rarement : un traitement professionnel complet évite qu’elles reviennent.",
-    "signes": ["Piqûres groupées ou alignées au réveil", "Petites taches noires sur le matelas, le sommier ou les draps", "Traces de sang sur les draps", "Mues ou insectes bruns de quelques millimètres dans les coutures"],
-    "methode": ["Inspection pièce par pièce pour repérer tous les refuges", "Fiche de préparation avant notre passage : linge à laver à 60 °C, pièces à dégager", "Traitement de la literie, des plinthes, du mobilier et des recoins", "Consignes après traitement et contrôle si nécessaire"],
+    "signes": [
+      "Piqûres groupées ou alignées au réveil",
+      "Petites taches noires sur le matelas, le sommier ou les draps",
+      "Traces de sang sur les draps",
+      "Mues ou insectes bruns de quelques millimètres dans les coutures"
+    ],
+    "methode": [
+      "Inspection pièce par pièce pour repérer tous les refuges",
+      "Fiche de préparation avant notre passage : linge à laver à 60 °C, pièces à dégager",
+      "Traitement de la literie, des plinthes, du mobilier et des recoins",
+      "Consignes après traitement et contrôle si nécessaire"
+    ],
     "lieux": "Appartements, maisons, hôtels, résidences, foyers, logements meublés."
   },
   {
@@ -37,8 +57,18 @@
     "img": "/assets/img/desinfection.jpg",
     "imgAlt": "Technicien HYGI3D traitant une cuisine professionnelle",
     "intro": "Les cafards fuient la lumière et se multiplient vite dans la chaleur des cuisines, des gaines techniques et des locaux poubelles. Un traitement ciblé là où ils se cachent est la clé.",
-    "signes": ["Insectes qui s’enfuient quand on allume la lumière", "Petites crottes noires et mues dans les placards ou derrière l’électroménager", "Odeur rance dans la cuisine", "Oothèques (petites capsules brunes) dans les recoins"],
-    "methode": ["Repérage des zones de passage et des refuges (gaines, joints, électroménager)", "Application d’un gel insecticide professionnel ciblé", "Conseils d’hygiène et de rangement pour éviter le retour", "Contrôle et complément de traitement si nécessaire"],
+    "signes": [
+      "Insectes qui s’enfuient quand on allume la lumière",
+      "Petites crottes noires et mues dans les placards ou derrière l’électroménager",
+      "Odeur rance dans la cuisine",
+      "Oothèques (petites capsules brunes) dans les recoins"
+    ],
+    "methode": [
+      "Repérage des zones de passage et des refuges (gaines, joints, électroménager)",
+      "Application d’un gel insecticide professionnel ciblé",
+      "Conseils d’hygiène et de rangement pour éviter le retour",
+      "Contrôle et complément de traitement si nécessaire"
+    ],
     "lieux": "Cuisines, restaurants, commerces alimentaires, immeubles, gaines et vide-ordures."
   },
   {
@@ -51,8 +81,66 @@
     "img": "/assets/img/desinfection.jpg",
     "imgAlt": "Désinfection d’une cuisine professionnelle par pulvérisation",
     "intro": "Après une infestation, dans un vide-ordures ou un local poubelles, ou sur des surfaces exposées à un risque sanitaire, une désinfection professionnelle remet les lieux en état.",
-    "signes": ["Local à assainir après une infestation de nuisibles", "Vide-ordures ou local poubelles malodorant", "Surfaces exposées à un risque sanitaire", "Besoin d’assainir avant une remise en location ou une réouverture"],
-    "methode": ["Évaluation des surfaces et des zones à risque", "Nettoyage préalable des zones les plus exposées", "Application d’un désinfectant professionnel adapté aux surfaces et à l’usage des lieux", "Consignes de remise en service des locaux"],
+    "signes": [
+      "Local à assainir après une infestation de nuisibles",
+      "Vide-ordures ou local poubelles malodorant",
+      "Surfaces exposées à un risque sanitaire",
+      "Besoin d’assainir avant une remise en location ou une réouverture"
+    ],
+    "methode": [
+      "Évaluation des surfaces et des zones à risque",
+      "Nettoyage préalable des zones les plus exposées",
+      "Application d’un désinfectant professionnel adapté aux surfaces et à l’usage des lieux",
+      "Consignes de remise en service des locaux"
+    ],
     "lieux": "Locaux professionnels, parties communes, vide-ordures, locaux poubelles, logements."
+  },
+  {
+    "slug": "puces",
+    "nom": "Puces",
+    "court": "Puces",
+    "h1": "Désinsectisation : traitement contre les puces",
+    "title": "Puces : traitement et désinsectisation – Yvelines, Île-de-France, Lyon | HYGI3D",
+    "description": "Puces dans la maison ou l’appartement : traitement des sols, tapis et couchages par des techniciens certifiés Certibiocide. Yvelines, Île-de-France et Lyon.",
+    "img": "/assets/img/punaises.jpg",
+    "imgAlt": "Technicienne HYGI3D inspectant un couchage à la lampe",
+    "intro": "Les puces arrivent souvent avec un animal, ou restent dans un logement après le départ des occupants précédents. Leurs œufs et leurs larves se cachent dans les tapis, les parquets et les couchages : c’est là qu’il faut traiter.",
+    "signes": [
+      "Piqûres groupées, souvent aux chevilles et aux jambes",
+      "Animaux qui se grattent beaucoup",
+      "Petits points noirs sur les couchages des animaux ou sur les tapis",
+      "Petits insectes sauteurs sur les sols ou les textiles"
+    ],
+    "methode": [
+      "Inspection des zones à risque : couchages, tapis, plinthes, parquets",
+      "Traitement insecticide professionnel des sols et des textiles",
+      "Traitement de vos animaux en parallèle, à voir avec votre vétérinaire",
+      "Consignes avant et après le passage (aspiration, lavage du linge), contrôle si nécessaire"
+    ],
+    "lieux": "Maisons, appartements, logements vides avant un emménagement, caves, lieux de vie des animaux."
+  },
+  {
+    "slug": "fourmis",
+    "nom": "Fourmis",
+    "court": "Fourmis",
+    "h1": "Désinsectisation : traitement contre les fourmis",
+    "title": "Fourmis : traitement et désinsectisation – Yvelines, Île-de-France, Lyon | HYGI3D",
+    "description": "Fourmis dans la cuisine, la maison ou un commerce : traitement par appâts pour atteindre la colonie, par des techniciens Certibiocide. Yvelines, Île-de-France, Lyon.",
+    "img": "/assets/img/desinfection.jpg",
+    "imgAlt": "Technicien HYGI3D traitant une cuisine professionnelle",
+    "intro": "Une colonne de fourmis dans la cuisine vient presque toujours d’un nid situé ailleurs : dans un mur, sous une dalle ou au jardin. Éliminer les fourmis visibles ne suffit pas, il faut atteindre la colonie.",
+    "signes": [
+      "Colonnes de fourmis le long des plinthes ou sur les plans de travail",
+      "Fourmis dans les placards à provisions ou près des points d’eau",
+      "Petits tas de terre ou de débris près des joints et des murs",
+      "Fourmis ailées qui apparaissent d’un coup aux beaux jours"
+    ],
+    "methode": [
+      "Suivi des pistes jusqu’aux points d’entrée et, si possible, jusqu’au nid",
+      "Pose d’appâts professionnels que les ouvrières rapportent à la colonie",
+      "Conseils pour boucher les points d’entrée",
+      "Conseils de rangement des aliments, contrôle si nécessaire"
+    ],
+    "lieux": "Cuisines, logements, commerces alimentaires, restaurants, terrasses et abords des bâtiments."
   }
 ]
